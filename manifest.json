@@ -1,14 +1,14 @@
 {
-  "name": "ECHELON · Engineering the Apex",
+  "name": "ECHELON · AI Agents & Enterprise ERP Platform",
   "short_name": "ECHELON",
-  "description": "Production-grade academic engineering for CS/IT scholars.",
+  "description": "Autonomous AI agentic applications and intelligent ERP software systems for modern enterprises.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0a0a0b",
-  "theme_color": "#6366f1",
+  "background_color": "#050811",
+  "theme_color": "#2563eb",
   "icons": [
     {
-      "src": "logo1.png",
+      "src": "logo.png",
       "type": "image/png"
     }
   ]
