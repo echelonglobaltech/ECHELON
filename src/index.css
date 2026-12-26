@@ -16,15 +16,16 @@
   }
 
   .dark {
-    --background: 225 18% 5%;      /* #090A0D obsidian */
-    --foreground: 240 11% 96%;     /* #F5F5F7 */
-    --card: 225 18% 9%;            /* #12141A */
-    --card-foreground: 240 11% 96%;
-    --muted: 225 14% 14%;
-    --muted-foreground: 220 9% 65%; /* #9CA3AF */
-    --border: 225 12% 16%;
-    --primary: 231 100% 59%;
+    --background: 225 22% 4.5%;    /* #08090C true obsidian */
+    --foreground: 240 14% 96%;     /* #F4F5F8 crisp off-white */
+    --card: 225 18% 8.5%;          /* #11131A elevated slate */
+    --card-foreground: 240 14% 96%;
+    --muted: 225 15% 13.5%;        /* #1D202A */
+    --muted-foreground: 220 11% 69%; /* #A7AFBE WCAG-friendly muted */
+    --border: 225 15% 17%;         /* crisp hairline */
+    --primary: 229 100% 68%;       /* #5B7BFF luminous cobalt for dark mode */
     --primary-foreground: 0 0% 100%;
+    color-scheme: dark;
   }
 
   * {
@@ -41,24 +42,50 @@
     @apply bg-background text-foreground antialiased transition-colors duration-300;
   }
 
+  html.dark body {
+    background-image: radial-gradient(
+      ellipse 70% 420px at 50% 0%,
+      rgba(45, 78, 255, 0.14),
+      transparent 72%
+    );
+    background-repeat: no-repeat;
+  }
+
   h1, h2, h3, h4 {
     font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
     letter-spacing: -0.03em;
+  }
+
+  /* Subtle dark-mode scrollbar */
+  html.dark ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  html.dark ::-webkit-scrollbar-track {
+    background: #08090C;
+  }
+  html.dark ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+    border: 2px solid #08090C;
+  }
+  html.dark ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.24);
   }
 }
 
 @layer utilities {
   .surface-light {
-    @apply bg-white border border-[#E6E8EC] dark:bg-[#12141A] dark:border-white/10;
+    @apply bg-white border border-[#E6E8EC] dark:bg-[#11131A] dark:border-white/[0.09];
   }
   .hairline-b {
-    @apply border-b border-[#E6E8EC] dark:border-white/10;
+    @apply border-b border-[#E6E8EC] dark:border-white/[0.09];
   }
   .hairline-t {
-    @apply border-t border-[#E6E8EC] dark:border-white/10;
+    @apply border-t border-[#E6E8EC] dark:border-white/[0.09];
   }
   .muted-ink {
-    @apply text-[#5C606B] dark:text-[#9CA3AF];
+    @apply text-[#5C606B] dark:text-[#A7AFBE];
   }
 }
 
@@ -71,8 +98,22 @@
 
 html.dark .arch-grid-bg {
   background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    linear-gradient(to right, rgba(255, 255, 255, 0.038) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.038) 1px, transparent 1px);
+}
+
+/* Luminous cobalt text readability in dark mode */
+html.dark .text-\[\#2D4EFF\] {
+  color: #7C93FF;
+}
+
+html.dark .bg-\[\#0C0D10\] {
+  background-color: #0B0D13;
+}
+
+html.dark .bg-\[\#14161B\],
+html.dark .bg-\[\#12141A\] {
+  background-color: #11131A;
 }
 
 @keyframes beam-flow {

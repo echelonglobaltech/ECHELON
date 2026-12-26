@@ -15,8 +15,8 @@ export default function ProductShowcase() {
             id={pillar.id}
             className={`py-24 md:py-32 ${
               isDarkBand
-                ? 'bg-[#0C0D10] text-[#F5F5F7]'
-                : 'bg-[#F8F8F6] dark:bg-[#111318] text-[#111216] dark:text-[#F5F5F7]'
+                ? 'bg-[#090B10] text-[#F4F5F8] border-y border-white/[0.06]'
+                : 'bg-[#F8F8F6] dark:bg-[#0E1118] text-[#111216] dark:text-[#F4F5F8]'
             }`}
           >
             <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
