@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import ErpSyncDiagram from '@/components/diagrams/ErpSyncDiagram';
+import { ErpWorkspaceVisual } from '@/components/visuals/ProductVisuals';
 
 const MODULES = {
   finance: {
@@ -52,24 +53,18 @@ export default function ErpPage() {
       <div className="max-w-7xl mx-auto">
         <Breadcrumb items={[{ label: 'ERP Core' }]} />
 
-        {/* Matched Brand Hero Banner (auto-adapts to dark mode) */}
-        <div className="relative rounded-[24px] overflow-hidden bg-[#d4d8d9] dark:bg-[#11131A] text-[#17171A] dark:text-[#F4F5F8] mb-12 border border-black/[0.06] dark:border-white/[0.08]">
-          <img
-            src="/images/erp-blocks.png"
-            alt="Precision aluminum and glass blocks representing Echelon ERP Core"
-            className="hidden md:block absolute right-0 top-0 h-full w-[50%] object-cover object-center dark:brightness-[0.45] dark:contrast-[1.08] select-none transition-all duration-300"
-          />
-          <div className="hidden md:block absolute inset-0 bg-gradient-to-r from-[#d8dbdd] via-[#d8dbdd]/92 to-transparent dark:from-[#08090C] dark:via-[#08090C]/90 pointer-events-none" />
-          <div className="relative z-10 p-8 sm:p-12 md:py-16 max-w-2xl">
-            <Badge variant="primary" className="bg-[#2D4EFF]/15 text-[#2D4EFF] border-[#2D4EFF]/25">
-              Echelon ERP Core
-            </Badge>
-            <h1 className="mt-4 font-display font-bold text-4xl sm:text-5xl leading-[1.06] tracking-[-0.035em] text-[#17171A] dark:text-[#F4F5F8]">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-14">
+          <div className="lg:col-span-6">
+            <Badge variant="primary">Echelon ERP Core</Badge>
+            <h1 className="mt-4 font-display font-bold text-4xl sm:text-5xl leading-[1.06] tracking-[-0.035em]">
               Modular AI-native ERP with zero-downtime connectors.
             </h1>
-            <p className="mt-4 text-base sm:text-lg text-[#17171A]/75 dark:text-[#A7AFBE] leading-relaxed">
+            <p className="mt-4 text-base sm:text-lg text-muted-foreground leading-relaxed">
               Run Finance, Procurement, Inventory, and HR on one audited ledger—or bridge directly into your existing SAP, Oracle, NetSuite, or Tally stack.
             </p>
+          </div>
+          <div className="lg:col-span-6">
+            <ErpWorkspaceVisual />
           </div>
         </div>
 
