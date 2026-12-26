@@ -26,6 +26,11 @@ export default function MetricsStrip() {
           </motion.div>
         ))}
       </div>
+      <div className="max-w-7xl mx-auto px-6 pb-8 -mt-4">
+        <p className="text-[12px] text-[#66666E] dark:text-[#9CA3AF]">
+          †Figures marked with † reflect internal benchmark targets and simulated workflows, not audited third-party customer guarantees.
+        </p>
+      </div>
     </section>
   );
 }

@@ -65,9 +65,9 @@ export const HERO_SCENARIOS = [
 ];
 
 export const METRICS = [
-  { value: 'Live', label: 'Jinvexa Learning Cloud', sub: 'Production multi-agent AI platform running at jinvexa.echelontech.online' },
-  { value: '94%', label: 'Autonomous Resolution', sub: 'Routine back-office exceptions handled with zero re-keying' },
-  { value: '< 180ms', label: 'Policy Latency', sub: 'Deterministic guardrails checked before every ERP tool call' },
+  { value: 'Live', label: 'Jinvexa AI University', sub: 'Production AI teaching agent running at jinvexa.echelontech.online' },
+  { value: '94%†', label: 'Routine Workflow Match', sub: 'Internal pilot target for exception handling with human sign-off' },
+  { value: '< 180ms†', label: 'Policy Check Target', sub: 'Simulated guardrail latency before ERP tool execution' },
   { value: 'SOC 2*', label: 'Aligned Controls', sub: '*Security controls designed around SOC 2 principles; formal certification not yet completed' },
 ];
 

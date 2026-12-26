@@ -6,9 +6,9 @@ const OG_IMAGE = `${SITE}/og-image.png`;
 
 const ROUTE_META = {
   '/': {
-    title: 'ECHELON — AI Agents, ERP Core & Jinvexa Learning Cloud',
+    title: 'ECHELON — AI Agents, AI University (Jinvexa), ERP Core & Automation',
     description:
-      'ECHELON builds autonomous AI agents, AI-native ERP applications, workflow automations, and Jinvexa Learning Cloud (jinvexa.echelontech.online) for modern enterprises.',
+      'ECHELON builds specialized AI agents, Jinvexa AI University (our live AI teaching agent at jinvexa.echelontech.online), practical ERP software, and governed workflow automations.',
     crumb: null,
   },
   '/platform': {
