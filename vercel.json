@@ -1,6 +1,6 @@
 {
   "rewrites": [
     { "source": "/api/(.*)", "destination": "/api/$1" },
-    { "source": "/((?!api/|assets/|logo\\.png|logo1\\.png|favicon\\.ico|manifest\\.json|sitemap\\.xml).*)", "destination": "/index.html" }
+    { "source": "/((?!api/|assets/|images/|logo\\.png|logo1\\.png|og-image\\.png|favicon\\.ico|manifest\\.json|sitemap\\.xml|robots\\.txt).*)", "destination": "/index.html" }
   ]
 }

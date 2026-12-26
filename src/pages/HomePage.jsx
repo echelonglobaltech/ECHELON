@@ -6,14 +6,14 @@ import { JINVEXA_URL } from '@/data/platformData';
 export default function HomePage() {
   return (
     <main id="main-content" className="pt-12">
-      {/* ═══ BAND 1: FLAGSHIP HERO — PURE WHITE ═══ */}
-      <section className="bg-[#FFFFFF] dark:bg-[#000000] text-[#1D1D1F] dark:text-[#F5F5F7] pt-16 sm:pt-24 pb-6 overflow-hidden">
-        <div className="max-w-[980px] mx-auto px-6 text-center">
+      {/* ═══ BAND 1: FLAGSHIP HERO — SEAMLESS GALLERY WHITE ═══ */}
+      <section className="relative bg-[#FFFFFF] text-[#1D1D1F] overflow-hidden">
+        <div className="relative z-10 max-w-[980px] mx-auto px-6 pt-16 sm:pt-20 pb-4 text-center">
           <motion.h1
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="font-display font-bold text-[44px] sm:text-[64px] md:text-[76px] leading-[1.03] tracking-[-0.04em]"
+            className="font-display font-bold text-[44px] sm:text-[62px] md:text-[72px] leading-[1.03] tracking-[-0.04em]"
           >
             ECHELON
           </motion.h1>
@@ -22,7 +22,7 @@ export default function HomePage() {
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
-            className="mt-3 text-[21px] sm:text-[28px] font-normal tracking-[-0.02em] text-[#1D1D1F]/85 dark:text-[#F5F5F7]/85"
+            className="mt-2.5 text-[21px] sm:text-[28px] font-normal tracking-[-0.02em] text-[#1D1D1F]/85"
           >
             Software that runs the work.
           </motion.p>
@@ -31,38 +31,41 @@ export default function HomePage() {
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.16, ease: [0.22, 1, 0.36, 1] }}
-            className="mt-6 flex items-center justify-center gap-7"
+            className="mt-5 flex items-center justify-center gap-7"
           >
             <a
               href={JINVEXA_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="editorial-link"
+              className="inline-flex items-center gap-1 text-[17px] font-normal text-[#0066CC] hover:opacity-75 transition-opacity"
             >
               Explore Jinvexa <ChevronRight size={16} strokeWidth={1.8} />
             </a>
-            <Link to="/contact" className="editorial-link">
+            <Link
+              to="/contact"
+              className="inline-flex items-center gap-1 text-[17px] font-normal text-[#0066CC] hover:opacity-75 transition-opacity"
+            >
               Book a demo <ChevronRight size={16} strokeWidth={1.8} />
             </Link>
           </motion.div>
         </div>
 
         <motion.div
-          initial={{ opacity: 0, y: 26, scale: 0.985 }}
+          initial={{ opacity: 0, y: 20, scale: 0.985 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
-          transition={{ duration: 0.85, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-          className="mt-8 max-w-[1280px] mx-auto px-4 sm:px-6"
+          transition={{ duration: 0.85, delay: 0.18, ease: [0.22, 1, 0.36, 1] }}
+          className="max-w-[1180px] mx-auto px-4 pb-8"
         >
           <img
             src="/images/hero-monolith.png"
             alt="ECHELON sculpted glass and anodized aluminum architectural form"
-            className="w-full h-auto max-h-[560px] object-contain mx-auto select-none dark:rounded-3xl dark:opacity-95"
+            className="w-full h-auto max-h-[500px] object-contain mx-auto select-none"
           />
         </motion.div>
       </section>
 
-      {/* ═══ BAND 2: JINVEXA SPOTLIGHT — PURE BLACK ═══ */}
-      <section className="mt-3 bg-[#000000] text-[#F5F5F7] pt-20 sm:pt-28 pb-8 overflow-hidden">
+      {/* ═══ BAND 2: JINVEXA SPOTLIGHT — FULL-BLEED PURE BLACK ═══ */}
+      <section className="mt-3 bg-[#000000] text-[#F5F5F7] pt-16 sm:pt-24 pb-8 overflow-hidden border-t border-white/[0.06]">
         <div className="max-w-[980px] mx-auto px-6 text-center">
           <motion.h2
             initial={{ opacity: 0, y: 16 }}
@@ -104,30 +107,36 @@ export default function HomePage() {
         </div>
 
         <motion.div
-          initial={{ opacity: 0, y: 28 }}
+          initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.8 }}
-          className="mt-8 max-w-[1200px] mx-auto px-4 sm:px-6"
+          className="mt-6 max-w-[1140px] mx-auto px-4"
         >
           <img
             src="/images/jinvexa-slab.png"
             alt="Jinvexa layered smoked glass knowledge sheets"
-            className="w-full h-auto max-h-[520px] object-contain mx-auto select-none"
+            className="w-full h-auto max-h-[480px] object-contain mx-auto select-none"
           />
         </motion.div>
       </section>
 
-      {/* ═══ BAND 3: TWO-UP PRODUCT TILES ═══ */}
+      {/* ═══ BAND 3: TWO-UP FULL-BLEED PRODUCT TILES (ZERO IMAGE SEAMS) ═══ */}
       <section className="p-3 bg-[#FFFFFF] dark:bg-[#000000]">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-          {/* ERP Core */}
-          <div className="bg-[#F5F5F7] dark:bg-[#111114] text-[#1D1D1F] dark:text-[#F5F5F7] pt-14 sm:pt-16 pb-6 px-6 text-center flex flex-col justify-between min-h-[560px] overflow-hidden">
-            <div>
+          {/* ERP Core — Full-bleed edge-to-edge render */}
+          <div className="relative h-[520px] sm:h-[580px] overflow-hidden bg-[#d4d8d9]">
+            <img
+              src="/images/erp-blocks.png"
+              alt="Precision aluminum and glass blocks representing Echelon ERP Core"
+              className="absolute inset-0 w-full h-full object-cover object-[50%_72%] select-none"
+            />
+            <div className="absolute inset-x-0 top-0 h-52 bg-gradient-to-b from-[#d8dbdd]/95 via-[#d8dbdd]/70 to-transparent pointer-events-none" />
+            <div className="relative z-10 pt-12 px-6 text-center text-[#1D1D1F]">
               <h2 className="font-display font-bold text-[34px] sm:text-[42px] leading-[1.08] tracking-[-0.035em]">
                 ERP Core
               </h2>
-              <p className="mt-2 text-[19px] sm:text-[21px] text-[#1D1D1F]/80 dark:text-[#F5F5F7]/80 tracking-[-0.015em]">
+              <p className="mt-1.5 text-[18px] sm:text-[21px] text-[#1D1D1F]/85 tracking-[-0.015em]">
                 Every team. One calm system.
               </p>
               <div className="mt-4 flex items-center justify-center gap-6">
@@ -139,20 +148,21 @@ export default function HomePage() {
                 </Link>
               </div>
             </div>
-            <img
-              src="/images/erp-blocks.png"
-              alt="Precision aluminum and glass blocks representing Echelon ERP Core"
-              className="mt-8 w-full max-h-[340px] object-contain mx-auto select-none"
-            />
           </div>
 
-          {/* AgentOS */}
-          <div className="bg-[#0A0A0C] text-[#F5F5F7] pt-14 sm:pt-16 pb-6 px-6 text-center flex flex-col justify-between min-h-[560px] overflow-hidden">
-            <div>
+          {/* AgentOS — Full-bleed edge-to-edge render */}
+          <div className="relative h-[520px] sm:h-[580px] overflow-hidden bg-[#080808]">
+            <img
+              src="/images/agentos-sphere.png"
+              alt="Minimalist dark titanium sphere representing Echelon AgentOS"
+              className="absolute inset-0 w-full h-full object-cover object-[50%_62%] select-none"
+            />
+            <div className="absolute inset-x-0 top-0 h-52 bg-gradient-to-b from-[#080808]/95 via-[#080808]/70 to-transparent pointer-events-none" />
+            <div className="relative z-10 pt-12 px-6 text-center text-[#F5F5F7]">
               <h2 className="font-display font-bold text-[34px] sm:text-[42px] leading-[1.08] tracking-[-0.035em]">
                 AgentOS
               </h2>
-              <p className="mt-2 text-[19px] sm:text-[21px] text-[#F5F5F7]/80 tracking-[-0.015em]">
+              <p className="mt-1.5 text-[18px] sm:text-[21px] text-[#F5F5F7]/85 tracking-[-0.015em]">
                 Built to act. Ready to answer.
               </p>
               <div className="mt-4 flex items-center justify-center gap-6">
@@ -164,11 +174,6 @@ export default function HomePage() {
                 </Link>
               </div>
             </div>
-            <img
-              src="/images/agentos-sphere.png"
-              alt="Minimalist dark titanium sphere representing Echelon AgentOS"
-              className="mt-8 w-full max-h-[340px] object-contain mx-auto select-none"
-            />
           </div>
         </div>
       </section>
