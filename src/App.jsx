@@ -5,6 +5,7 @@ import { Toaster } from 'sonner';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import RouteSeo from '@/components/RouteSeo';
 
 const HomePage = lazy(() => import('@/pages/HomePage'));
 const PlatformPage = lazy(() => import('@/pages/PlatformPage'));
@@ -48,6 +49,7 @@ export default function App() {
   return (
     <TooltipProvider>
       <div className="min-h-screen flex flex-col">
+        <RouteSeo />
         <Navbar
           dark={dark}
           onToggleTheme={() => setDark((d) => !d)}
