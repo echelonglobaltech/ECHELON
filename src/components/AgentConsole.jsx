@@ -98,8 +98,8 @@ export default function AgentConsole() {
                   onClick={() => selectAgent(key)}
                   className={`text-left p-4 rounded-2xl border transition-all ${
                     active
-                      ? 'bg-[#14161B] border-[#2D4EFF] shadow-[0_0_0_1px_rgba(45,78,255,0.3)]'
-                      : 'bg-[#14161B]/50 border-white/10 hover:border-white/25'
+                      ? 'bg-[#11131A] border-[#2D4EFF] shadow-[0_0_0_1px_rgba(45,78,255,0.3)]'
+                      : 'bg-[#11131A]/50 border-white/10 hover:border-white/25'
                   }`}
                 >
                   <p className="text-[14.5px] font-semibold text-white">{item.name}</p>
@@ -109,7 +109,7 @@ export default function AgentConsole() {
             })}
           </div>
 
-          <div className="lg:col-span-9 rounded-[24px] border border-white/10 bg-[#14161B] overflow-hidden shadow-dark flex flex-col">
+          <div className="lg:col-span-9 rounded-[24px] border border-white/10 bg-[#11131A] overflow-hidden shadow-dark flex flex-col">
             <div className="px-5 py-3.5 border-b border-white/10 flex flex-wrap items-center justify-between gap-3 bg-[#0C0D10]/60 font-mono text-[12px]">
               <span className="text-[#D1D5DB]">{sim.blueprint}</span>
               <div className="flex items-center gap-3">

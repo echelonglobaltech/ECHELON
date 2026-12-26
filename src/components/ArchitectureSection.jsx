@@ -51,7 +51,7 @@ export default function ArchitectureSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.25 }}
               transition={{ duration: 0.4, delay: idx * 0.05 }}
-              className="rounded-[22px] p-6 md:p-7 border border-[#E6E8EC] dark:border-white/10 bg-[#F8F8F6] dark:bg-[#14161B] grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8 items-center"
+              className="rounded-[22px] p-6 md:p-7 border border-[#E5E5EA] dark:border-white/10 bg-[#F5F5F7] dark:bg-[#11131A] grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8 items-center"
             >
               <div className="lg:col-span-4 flex items-center gap-4">
                 <span className="font-mono text-[12px] font-semibold px-3 py-1.5 rounded-full bg-[#2D4EFF]/10 text-[#2D4EFF]">
@@ -68,7 +68,7 @@ export default function ArchitectureSection() {
                 {layer.chips.map((c) => (
                   <span
                     key={c}
-                    className="px-3 py-1 rounded-full text-[11.5px] font-mono bg-white dark:bg-[#0C0D10] border border-[#E6E8EC] dark:border-white/10 text-[#5C606B] dark:text-[#9CA3AF]"
+                    className="px-3 py-1 rounded-full text-[11.5px] font-mono bg-white dark:bg-[#0C0D10] border border-[#E5E5EA] dark:border-white/10 text-[#5C606B] dark:text-[#9CA3AF]"
                   >
                     {c}
                   </span>

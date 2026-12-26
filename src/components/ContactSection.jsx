@@ -56,7 +56,7 @@ export default function ContactSection({ selectedTrack }) {
   };
 
   const fieldCls =
-    'w-full px-4 py-3 rounded-xl border border-[#E6E8EC] dark:border-white/15 bg-[#F8F8F6] dark:bg-[#0C0D10] text-[14.5px] text-[#111216] dark:text-[#F5F5F7] placeholder:text-[#9CA3AF] focus:outline-none focus:ring-2 focus:ring-[#2D4EFF]/30 focus:border-[#2D4EFF] transition-all';
+    'w-full px-4 py-3 rounded-xl border border-[#E5E5EA] dark:border-white/15 bg-[#F5F5F7] dark:bg-[#0C0D10] text-[14.5px] text-[#111216] dark:text-[#F5F5F7] placeholder:text-[#9CA3AF] focus:outline-none focus:ring-2 focus:ring-[#2D4EFF]/30 focus:border-[#2D4EFF] transition-all';
 
   return (
     <section id="contact" className="py-24 md:py-32 bg-white dark:bg-[#0C0D10] hairline-t">
@@ -84,7 +84,7 @@ export default function ContactSection({ selectedTrack }) {
 
           <div className="mt-8 space-y-4 text-[14px]">
             <div className="flex items-center gap-3 text-[#111216] dark:text-[#F5F5F7]">
-              <div className="w-10 h-10 rounded-full border border-[#E6E8EC] dark:border-white/15 flex items-center justify-center text-[#2D4EFF]">
+              <div className="w-10 h-10 rounded-full border border-[#E5E5EA] dark:border-white/15 flex items-center justify-center text-[#2D4EFF]">
                 <Mail size={16} strokeWidth={1.7} />
               </div>
               <a href="mailto:echelonglobaltech@gmail.com" className="hover:text-[#2D4EFF] transition-colors font-medium">
@@ -92,7 +92,7 @@ export default function ContactSection({ selectedTrack }) {
               </a>
             </div>
             <div className="flex items-center gap-3 text-[#5C606B] dark:text-[#9CA3AF]">
-              <div className="w-10 h-10 rounded-full border border-[#E6E8EC] dark:border-white/15 flex items-center justify-center text-[#10B981]">
+              <div className="w-10 h-10 rounded-full border border-[#E5E5EA] dark:border-white/15 flex items-center justify-center text-[#10B981]">
                 <Lock size={16} strokeWidth={1.7} />
               </div>
               <span>Protected under mutual NDA. Never shared.</span>
@@ -100,7 +100,7 @@ export default function ContactSection({ selectedTrack }) {
           </div>
         </div>
 
-        <div className="lg:col-span-7 rounded-[26px] p-7 sm:p-9 border border-[#E6E8EC] dark:border-white/10 bg-white dark:bg-[#14161B] shadow-soft dark:shadow-dark">
+        <div className="lg:col-span-7 rounded-[26px] p-7 sm:p-9 border border-[#E5E5EA] dark:border-white/10 bg-white dark:bg-[#11131A] shadow-soft dark:shadow-dark">
           {status === 'success' ? (
             <div className="py-10 text-center">
               <CheckCircle2 size={42} className="text-[#10B981] mx-auto mb-4" strokeWidth={1.6} />
@@ -113,7 +113,7 @@ export default function ContactSection({ selectedTrack }) {
               <button
                 type="button"
                 onClick={() => setStatus('idle')}
-                className="mt-6 px-5 py-2.5 rounded-full border border-[#E6E8EC] dark:border-white/15 text-[13.5px] font-semibold hover:border-[#2D4EFF]/40"
+                className="mt-6 px-5 py-2.5 rounded-full border border-[#E5E5EA] dark:border-white/15 text-[13.5px] font-semibold hover:border-[#2D4EFF]/40"
               >
                 Send another request
               </button>

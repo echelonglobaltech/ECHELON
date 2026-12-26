@@ -48,18 +48,29 @@ const MODULES = {
 
 export default function ErpPage() {
   return (
-    <main className="pt-28 pb-24 px-6">
+    <main className="pt-24 pb-24 px-6 bg-background text-foreground">
       <div className="max-w-7xl mx-auto">
         <Breadcrumb items={[{ label: 'ERP Core' }]} />
 
-        <div className="max-w-3xl mb-12">
-          <Badge variant="primary">Echelon ERP Core</Badge>
-          <h1 className="mt-3 font-display font-bold text-4xl sm:text-5xl leading-[1.08]">
-            Modular AI-native ERP with zero-downtime connectors.
-          </h1>
-          <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
-            Run Finance, Procurement, Inventory, and HR on one audited ledger—or bridge directly into your existing SAP, Oracle, NetSuite, or Tally stack.
-          </p>
+        {/* Matched Brand Hero Banner */}
+        <div className="relative rounded-[24px] overflow-hidden bg-[#d4d8d9] text-[#17171A] mb-12 border border-black/[0.06]">
+          <img
+            src="/images/erp-blocks.png"
+            alt="Precision aluminum and glass blocks representing Echelon ERP Core"
+            className="hidden md:block absolute right-0 top-0 h-full w-[50%] object-cover object-center select-none"
+          />
+          <div className="hidden md:block absolute inset-0 bg-gradient-to-r from-[#d8dbdd] via-[#d8dbdd]/92 to-transparent pointer-events-none" />
+          <div className="relative z-10 p-8 sm:p-12 md:py-16 max-w-2xl">
+            <Badge variant="primary" className="bg-[#2D4EFF]/15 text-[#2D4EFF] border-[#2D4EFF]/25">
+              Echelon ERP Core
+            </Badge>
+            <h1 className="mt-4 font-display font-bold text-4xl sm:text-5xl leading-[1.06] tracking-[-0.035em] text-[#17171A]">
+              Modular AI-native ERP with zero-downtime connectors.
+            </h1>
+            <p className="mt-4 text-base sm:text-lg text-[#17171A]/75 leading-relaxed">
+              Run Finance, Procurement, Inventory, and HR on one audited ledger—or bridge directly into your existing SAP, Oracle, NetSuite, or Tally stack.
+            </p>
+          </div>
         </div>
 
         <Tabs defaultValue="finance" className="mb-14">

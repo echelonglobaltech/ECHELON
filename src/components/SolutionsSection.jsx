@@ -4,7 +4,7 @@ import { SOLUTIONS } from '../data/platformData.js';
 
 export default function SolutionsSection() {
   return (
-    <section id="solutions" className="py-24 md:py-32 bg-[#F8F8F6] dark:bg-[#111318] hairline-t">
+    <section id="solutions" className="py-24 md:py-32 bg-[#F5F5F7] dark:bg-[#0E1016] hairline-t">
       <div className="max-w-7xl mx-auto px-6">
         <div className="max-w-2xl mb-14">
           <span className="font-mono text-[11.5px] uppercase tracking-[0.08em] font-semibold text-[#2D4EFF]">
@@ -26,7 +26,7 @@ export default function SolutionsSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.25 }}
               transition={{ duration: 0.4, delay: idx * 0.04 }}
-              className="rounded-[22px] p-6 border border-[#E6E8EC] dark:border-white/10 bg-white dark:bg-[#14161B] flex flex-col"
+              className="rounded-[22px] p-6 border border-[#E5E5EA] dark:border-white/10 bg-white dark:bg-[#11131A] flex flex-col"
             >
               <h3 className="font-display font-bold text-[19px] text-[#111216] dark:text-[#F5F5F7]">
                 {sol.industry}

@@ -7,7 +7,7 @@ export default function FaqAccordion() {
   const [openIdx, setOpenIdx] = useState(0);
 
   return (
-    <section id="faq" className="py-24 md:py-32 bg-[#F8F8F6] dark:bg-[#111318] hairline-t">
+    <section id="faq" className="py-24 md:py-32 bg-[#F5F5F7] dark:bg-[#0E1016] hairline-t">
       <div className="max-w-3xl mx-auto px-6">
         <div className="text-center mb-12">
           <span className="font-mono text-[11.5px] uppercase tracking-[0.08em] font-semibold text-[#2D4EFF]">
@@ -24,7 +24,7 @@ export default function FaqAccordion() {
             return (
               <div
                 key={item.q}
-                className="rounded-2xl border border-[#E6E8EC] dark:border-white/10 bg-white dark:bg-[#14161B] overflow-hidden"
+                className="rounded-2xl border border-[#E5E5EA] dark:border-white/10 bg-white dark:bg-[#11131A] overflow-hidden"
               >
                 <button
                   type="button"
@@ -34,7 +34,7 @@ export default function FaqAccordion() {
                 >
                   <span>{item.q}</span>
                   <span
-                    className={`w-7 h-7 rounded-full border border-[#E6E8EC] dark:border-white/15 flex items-center justify-center shrink-0 transition-transform duration-200 ${
+                    className={`w-7 h-7 rounded-full border border-[#E5E5EA] dark:border-white/15 flex items-center justify-center shrink-0 transition-transform duration-200 ${
                       isOpen ? 'rotate-45 text-[#2D4EFF] border-[#2D4EFF]/40' : 'text-[#5C606B] dark:text-[#9CA3AF]'
                     }`}
                   >
