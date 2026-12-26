@@ -17,6 +17,12 @@ const ROUTE_META = {
       'Orchestrate specialized AI agents with deterministic routing, RBAC policy guardrails, ERP tool calling, and immutable audit trails.',
     crumb: 'Platform',
   },
+  '/agents': {
+    title: 'AI Agents & Agent Platforming — Including Jinvexa AI University | ECHELON',
+    description:
+      'Explore ECHELON AI agents: Jinvexa AI Teaching Agent (AI University), Finance & AP Workflows, Procurement, Ops Triage, and governed AgentOS platforming.',
+    crumb: 'AI Agents',
+  },
   '/erp': {
     title: 'Echelon ERP Core — AI-Native Finance, Procurement & Inventory | ECHELON',
     description:

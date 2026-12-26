@@ -9,6 +9,7 @@ import RouteSeo from '@/components/RouteSeo';
 
 const HomePage = lazy(() => import('@/pages/HomePage'));
 const PlatformPage = lazy(() => import('@/pages/PlatformPage'));
+const AgentsPage = lazy(() => import('@/pages/AgentsPage'));
 const ErpPage = lazy(() => import('@/pages/ErpPage'));
 const AutomationsPage = lazy(() => import('@/pages/AutomationsPage'));
 const JinvexaPage = lazy(() => import('@/pages/JinvexaPage'));
@@ -67,6 +68,7 @@ export default function App() {
                 <Routes location={location}>
                   <Route path="/" element={<HomePage />} />
                   <Route path="/platform" element={<PlatformPage />} />
+                  <Route path="/agents" element={<AgentsPage />} />
                   <Route path="/erp" element={<ErpPage />} />
                   <Route path="/automations" element={<AutomationsPage />} />
                   <Route path="/jinvexa" element={<JinvexaPage />} />

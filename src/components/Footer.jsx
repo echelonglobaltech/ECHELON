@@ -21,6 +21,7 @@ export default function Footer() {
             <h4 className="font-semibold text-[#17171A] dark:text-[#F4F5F8] mb-3 text-[12px] uppercase tracking-[0.06em] font-mono">Platform</h4>
             <ul className="space-y-2">
               <li><Link to="/platform" className="hover:text-[#17171A] dark:hover:text-white">AgentOS</Link></li>
+              <li><Link to="/agents" className="hover:text-[#17171A] dark:hover:text-white">AI Agents</Link></li>
               <li><Link to="/erp" className="hover:text-[#17171A] dark:hover:text-white">ERP Core</Link></li>
               <li><Link to="/automations" className="hover:text-[#17171A] dark:hover:text-white">Automations</Link></li>
               <li><Link to="/architecture" className="hover:text-[#17171A] dark:hover:text-white">Architecture</Link></li>

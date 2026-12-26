@@ -5,6 +5,7 @@ import { Menu, Moon, Sun, X } from 'lucide-react';
 
 const LINKS = [
   { to: '/platform', label: 'Platform' },
+  { to: '/agents', label: 'AI Agents' },
   { to: '/erp', label: 'ERP Core' },
   { to: '/jinvexa', label: 'Jinvexa' },
   { to: '/automations', label: 'Automations' },
