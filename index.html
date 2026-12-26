@@ -24,7 +24,9 @@
       property="og:description"
       content="Autonomous AI agents, AI-native ERP systems, and Jinvexa Learning Cloud — live in production for enterprise teams."
     />
-    <meta property="og:image" content="https://www.echelontech.online/logo.png" />
+    <meta property="og:image" content="https://www.echelontech.online/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -33,7 +35,7 @@
       name="twitter:description"
       content="Enterprise AI platform building ERP applications, autonomous AI agents, workflow automations, and Jinvexa Learning Cloud."
     />
-    <meta name="twitter:image" content="https://www.echelontech.online/logo.png" />
+    <meta name="twitter:image" content="https://www.echelontech.online/og-image.png" />
 
     <link rel="icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" href="/logo.png" />
@@ -69,9 +71,49 @@
           {
             "@type": "SoftwareApplication",
             "name": "Echelon AgentOS & ERP Core",
-            "url": "https://www.echelontech.online/#agentos",
+            "url": "https://www.echelontech.online/platform",
             "applicationCategory": "BusinessApplication",
             "operatingSystem": "Web"
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "ECHELON",
+        "url": "https://www.echelontech.online/"
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Jinvexa, and how does it connect to ECHELON?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Jinvexa Learning Cloud (jinvexa.echelontech.online) is ECHELON's live production AI product built on the same multi-agent stack, transforming documents and SOPs into multi-format courses with text, Andrew and Ava audio, and 1080p video."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can ECHELON integrate with SAP, Oracle, NetSuite, Tally, or Odoo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Automation Studio connects via REST, GraphQL, SQL adapters, and webhooks so autonomous AI agents integrate cleanly with existing ERPs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do AI agents write directly into our production financial ledger?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Never without explicit policy authorization. High-impact actions route through deterministic checks and human-in-the-loop approval queues with immutable audit IDs."
+            }
           }
         ]
       }

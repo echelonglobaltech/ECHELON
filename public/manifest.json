@@ -1,14 +1,15 @@
 {
-  "name": "ECHELON · AI Agents & Enterprise ERP Platform",
+  "name": "ECHELON — AI Agents, ERP Core & Jinvexa",
   "short_name": "ECHELON",
-  "description": "Autonomous AI agentic applications and intelligent ERP software systems for modern enterprises.",
+  "description": "Enterprise AI platform powering autonomous AI agents, AI-native ERP applications, workflow automations, and Jinvexa Learning Cloud.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#050811",
-  "theme_color": "#2563eb",
+  "background_color": "#08090C",
+  "theme_color": "#2D4EFF",
   "icons": [
     {
-      "src": "logo.png",
+      "src": "/logo.png",
+      "sizes": "512x512",
       "type": "image/png"
     }
   ]
