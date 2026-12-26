@@ -13,8 +13,8 @@
 | **Primary Ink** | `#17171A` | `#F4F5F8` | Headings, body copy, high-contrast buttons |
 | **Muted Ink** | `#66666E` | `#A7AFBE` | Secondary descriptions, metadata, captions |
 | **Hairline Border** | `#E5E5EA` | `rgba(255,255,255,0.09)` | `1px` dividers, card outlines, input rings |
-| **Solid Action Accent** | `#2D4EFF` (hover `#1E3CE0`) | `#2D4EFF` (hover `#1E3CE0`) | Primary CTAs, active tabs |
-| **Dark-Mode Text Accent** | `#2D4EFF` | `#7C93FF` | Eyebrows, links, inline emphasis on dark surfaces |
+| **Solid Action Accent (`--primary`)** | `#2D4EFF` (hover `#1E3CE0`) | `#708BFF` (`229 100% 72%` in `src/index.css`) | Primary CTAs, active tabs |
+| **Dark-Mode Text Accent Override** | `#2D4EFF` | `#7C93FF` (`html.dark .text-[#2D4EFF]`) | Eyebrows, links, inline emphasis on dark surfaces |
 | **Live Indicator** | `#059669` (text) / `#10B981` (dot) | `#10B981` | Active system / live product status only |
 
 ### WCAG Contrast Verification

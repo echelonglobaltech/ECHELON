@@ -21,7 +21,7 @@ export const HERO_SCENARIOS = [
     id: 'invoice',
     label: 'Invoice Reconciliation',
     runId: 'run_8492',
-    agent: 'Finance & AP Autopilot',
+    agent: 'Finance & AP Workflows',
     prompt: 'Reconcile INV-4821 against PO-9904, validate GST code, and queue ledger voucher.',
     steps: [
       { title: 'Parsed invoice PDF & tax lines', tool: 'erp.docs.extract_invoice', ms: '142 ms' },
@@ -212,7 +212,7 @@ export const BENTO_PRODUCTS = [
   },
   {
     id: 'finance-ap',
-    title: 'Finance & AP Autopilot',
+    title: 'Finance & AP Workflows',
     category: 'Automations',
     span: 'lg:col-span-2',
     description:
