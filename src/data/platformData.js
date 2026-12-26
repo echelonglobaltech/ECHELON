@@ -68,7 +68,7 @@ export const METRICS = [
   { value: 'Live', label: 'Jinvexa Learning Cloud', sub: 'Production multi-agent AI platform running at jinvexa.echelontech.online' },
   { value: '94%', label: 'Autonomous Resolution', sub: 'Routine back-office exceptions handled with zero re-keying' },
   { value: '< 180ms', label: 'Policy Latency', sub: 'Deterministic guardrails checked before every ERP tool call' },
-  { value: 'SOC 2', label: 'Ready Architecture', sub: 'Tenant isolation, RBAC, vault secrets, and immutable audit logs' },
+  { value: 'SOC 2*', label: 'Aligned Controls', sub: '*Security controls designed around SOC 2 principles; formal certification not yet completed' },
 ];
 
 export const FLAGSHIP_PILLARS = [

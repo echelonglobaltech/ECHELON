@@ -1,11 +1,10 @@
 import { useState } from 'react';
 import Hero from '@/components/Hero';
-import MetricsStrip from '@/components/MetricsStrip';
+import PersonaPaths from '@/components/PersonaPaths';
 import ProductShowcase from '@/components/ProductShowcase';
-import AgentConsole from '@/components/AgentConsole';
-import ArchitectureSection from '@/components/ArchitectureSection';
-import TrustSection from '@/components/TrustSection';
+import JinvexaCaseStudy from '@/components/JinvexaCaseStudy';
 import SolutionsSection from '@/components/SolutionsSection';
+import TrustSection from '@/components/TrustSection';
 import PricingSection from '@/components/PricingSection';
 import FaqAccordion from '@/components/FaqAccordion';
 import ContactSection from '@/components/ContactSection';
@@ -22,12 +21,11 @@ export default function HomePage() {
   return (
     <main id="main-content">
       <Hero />
-      <MetricsStrip />
+      <PersonaPaths />
       <ProductShowcase />
-      <AgentConsole />
-      <ArchitectureSection />
-      <TrustSection />
+      <JinvexaCaseStudy />
       <SolutionsSection />
+      <TrustSection />
       <PricingSection onSelectTier={handleSelectTier} />
       <FaqAccordion />
       <ContactSection selectedTrack={selectedTrack} />
