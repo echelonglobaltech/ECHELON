@@ -72,8 +72,8 @@ export default function Hero() {
           className="dark:hidden w-full h-auto max-h-[500px] object-contain mx-auto select-none"
         />
         <img
-          src="/images/jinvexa-slab.png"
-          alt="ECHELON layered smoked glass sheets"
+          src="/images/hero-dark.png"
+          alt="ECHELON dark smoked glass and black anodized aluminum monolith"
           className="hidden dark:block w-full h-auto max-h-[480px] object-contain mx-auto select-none"
         />
       </motion.div>
