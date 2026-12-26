@@ -5,26 +5,26 @@
 @layer base {
   :root {
     --background: 0 0% 100%;         /* #FFFFFF pure gallery white */
-    --foreground: 240 4% 12%;        /* #1D1D1F calm ink */
-    --card: 0 0% 100%;
-    --card-foreground: 240 4% 12%;
+    --foreground: 240 6% 10%;        /* #17171A crisp ink */
+    --card: 0 0% 100%;               /* #FFFFFF */
+    --card-foreground: 240 6% 10%;
     --muted: 240 12% 96%;            /* #F5F5F7 */
-    --muted-foreground: 240 3% 44%;  /* #6E6E73 */
-    --border: 240 6% 90%;            /* #E5E5E7 */
-    --primary: 211 100% 40%;         /* #0066CC quiet editorial blue */
+    --muted-foreground: 240 4% 42%;  /* #66666E */
+    --border: 240 8% 90%;            /* #E5E5EA */
+    --primary: 231 100% 59%;         /* #2D4EFF deep cobalt */
     --primary-foreground: 0 0% 100%;
     color-scheme: light;
   }
 
   .dark {
-    --background: 0 0% 0%;           /* #000000 true black */
-    --foreground: 240 12% 96%;       /* #F5F5F7 */
-    --card: 240 8% 6%;               /* #0E0E11 */
-    --card-foreground: 240 12% 96%;
-    --muted: 240 6% 12%;
-    --muted-foreground: 240 5% 65%;  /* #A1A1A6 */
-    --border: 240 5% 18%;            /* #2C2C2E */
-    --primary: 210 100% 56%;         /* #2997FF crisp dark-mode link blue */
+    --background: 225 22% 4.5%;      /* #08090C obsidian */
+    --foreground: 240 14% 96%;       /* #F4F5F8 crisp off-white */
+    --card: 225 18% 8.5%;            /* #11131A elevated slate */
+    --card-foreground: 240 14% 96%;
+    --muted: 225 15% 13.5%;
+    --muted-foreground: 220 11% 69%; /* #A7AFBE WCAG AA+ */
+    --border: 225 14% 17%;
+    --primary: 229 100% 72%;         /* #708BFF luminous cobalt */
     --primary-foreground: 0 0% 100%;
     color-scheme: dark;
   }
@@ -35,7 +35,7 @@
 
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 64px;
+    scroll-padding-top: 76px;
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -44,34 +44,46 @@
   html:not(.dark),
   html:not(.dark) body {
     background-color: #FFFFFF;
-    color: #1D1D1F;
+    color: #17171A;
   }
 
   html.dark,
   html.dark body {
-    background-color: #000000;
-    color: #F5F5F7;
+    background-color: #08090C;
+    color: #F4F5F8;
   }
 
   h1, h2, h3, h4 {
     font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    letter-spacing: -0.035em;
+    letter-spacing: -0.032em;
+  }
+
+  html.dark ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  html.dark ::-webkit-scrollbar-track {
+    background: #08090C;
+  }
+  html.dark ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+    border: 2px solid #08090C;
   }
 }
 
-/* Quiet editorial chevron link */
-.editorial-link {
-  @apply inline-flex items-center gap-1 text-[17px] font-normal transition-opacity hover:opacity-75;
-  color: #0066CC;
+@layer utilities {
+  .hairline-b {
+    @apply border-b border-[#E5E5EA] dark:border-white/[0.09];
+  }
+  .hairline-t {
+    @apply border-t border-[#E5E5EA] dark:border-white/[0.09];
+  }
 }
 
-html.dark .editorial-link {
-  color: #2997FF;
-}
-
-.editorial-link-dark {
-  @apply inline-flex items-center gap-1 text-[17px] font-normal transition-opacity hover:opacity-75;
-  color: #2997FF;
+/* Luminous cobalt text readability in dark mode */
+html.dark .text-\[\#2D4EFF\] {
+  color: #7C93FF;
 }
 
 @keyframes beam-flow {
