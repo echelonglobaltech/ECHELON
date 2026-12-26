@@ -64,13 +64,6 @@ export const HERO_SCENARIOS = [
   },
 ];
 
-export const METRICS = [
-  { value: 'Live', label: 'Jinvexa AI University', sub: 'Production AI teaching agent running at jinvexa.echelontech.online' },
-  { value: '94%†', label: 'Routine Workflow Match', sub: 'Internal pilot target for exception handling with human sign-off' },
-  { value: '< 180ms†', label: 'Policy Check Target', sub: 'Simulated guardrail latency before ERP tool execution' },
-  { value: 'SOC 2*', label: 'Aligned Controls', sub: '*Security controls designed around SOC 2 principles; formal certification not yet completed' },
-];
-
 export const FLAGSHIP_PILLARS = [
   {
     id: 'jinvexa',
