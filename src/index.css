@@ -3,6 +3,34 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --background: 60 11% 97%;      /* #F8F8F6 alabaster */
+    --foreground: 228 13% 8%;      /* #111216 ink */
+    --card: 0 0% 100%;             /* #FFFFFF */
+    --card-foreground: 228 13% 8%;
+    --muted: 220 14% 94%;
+    --muted-foreground: 224 8% 39%; /* #5C606B */
+    --border: 220 13% 91%;         /* #E6E8EC */
+    --primary: 231 100% 59%;       /* #2D4EFF deep cobalt */
+    --primary-foreground: 0 0% 100%;
+  }
+
+  .dark {
+    --background: 225 18% 5%;      /* #090A0D obsidian */
+    --foreground: 240 11% 96%;     /* #F5F5F7 */
+    --card: 225 18% 9%;            /* #12141A */
+    --card-foreground: 240 11% 96%;
+    --muted: 225 14% 14%;
+    --muted-foreground: 220 9% 65%; /* #9CA3AF */
+    --border: 225 12% 16%;
+    --primary: 231 100% 59%;
+    --primary-foreground: 0 0% 100%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
   html {
     scroll-behavior: smooth;
     scroll-padding-top: 84px;
@@ -10,11 +38,7 @@
   }
 
   body {
-    @apply bg-[#F8F8F6] text-[#111216] transition-colors duration-300;
-  }
-
-  html.dark body {
-    @apply bg-[#0C0D10] text-[#F5F5F7];
+    @apply bg-background text-foreground antialiased transition-colors duration-300;
   }
 
   h1, h2, h3, h4 {
@@ -25,27 +49,19 @@
 
 @layer utilities {
   .surface-light {
-    @apply bg-white border border-[#E6E8EC] dark:bg-[#14161B] dark:border-white/10;
+    @apply bg-white border border-[#E6E8EC] dark:bg-[#12141A] dark:border-white/10;
   }
-
-  .surface-dark {
-    @apply bg-[#14161B] border border-white/10 text-[#F5F5F7];
-  }
-
   .hairline-b {
     @apply border-b border-[#E6E8EC] dark:border-white/10;
   }
-
   .hairline-t {
     @apply border-t border-[#E6E8EC] dark:border-white/10;
   }
-
   .muted-ink {
     @apply text-[#5C606B] dark:text-[#9CA3AF];
   }
 }
 
-/* Subtle architectural grid for hero stage / architecture */
 .arch-grid-bg {
   background-image:
     linear-gradient(to right, rgba(17, 18, 22, 0.04) 1px, transparent 1px),
@@ -57,4 +73,15 @@ html.dark .arch-grid-bg {
   background-image:
     linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+}
+
+@keyframes beam-flow {
+  0% { stroke-dashoffset: 32; }
+  100% { stroke-dashoffset: 0; }
+}
+.animate-beam {
+  animation: beam-flow 1.4s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-beam { animation: none; }
 }

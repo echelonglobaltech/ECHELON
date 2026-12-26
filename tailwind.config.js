@@ -10,29 +10,31 @@ export default {
         mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
       colors: {
+        border: 'hsl(var(--border))',
+        background: 'hsl(var(--background))',
+        foreground: 'hsl(var(--foreground))',
+        card: {
+          DEFAULT: 'hsl(var(--card))',
+          foreground: 'hsl(var(--card-foreground))',
+        },
+        muted: {
+          DEFAULT: 'hsl(var(--muted))',
+          foreground: 'hsl(var(--muted-foreground))',
+        },
+        primary: {
+          DEFAULT: 'hsl(var(--primary))',
+          foreground: 'hsl(var(--primary-foreground))',
+        },
         alabaster: '#F8F8F6',
-        charcoal: '#0C0D10',
-        obsidian: '#14161B',
-        ink: {
-          DEFAULT: '#111216',
-          muted: '#5C606B',
-        },
-        cobalt: {
-          DEFAULT: '#2D4EFF',
-          hover: '#1E3CE0',
-          soft: 'rgba(45, 78, 255, 0.08)',
-        },
-        mineral: '#E6E8EC',
+        charcoal: '#090A0D',
+        obsidian: '#12141A',
+        cobalt: '#2D4EFF',
         live: '#10B981',
-      },
-      borderRadius: {
-        card: '22px',
-        stage: '26px',
       },
       boxShadow: {
         soft: '0 20px 50px rgba(17, 18, 22, 0.06)',
         lift: '0 24px 64px rgba(17, 18, 22, 0.1)',
-        dark: '0 28px 80px rgba(0, 0, 0, 0.45)',
+        dark: '0 28px 80px rgba(0, 0, 0, 0.48)',
       },
     },
   },
