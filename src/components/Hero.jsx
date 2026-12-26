@@ -6,8 +6,8 @@ import { HeroPlatformVisual } from '@/components/visuals/ProductVisuals';
 
 export default function Hero() {
   return (
-    <section className="relative pt-28 sm:pt-32 pb-16 sm:pb-24 bg-[#FFFFFF] dark:bg-[#08090C] text-[#17171A] dark:text-[#F4F5F8] overflow-hidden">
-      <div className="max-w-5xl mx-auto px-6 text-center">
+    <section className="relative pt-24 sm:pt-32 pb-14 sm:pb-24 bg-[#FFFFFF] dark:bg-[#08090C] text-[#17171A] dark:text-[#F4F5F8] overflow-hidden">
+      <div className="max-w-5xl mx-auto px-5 sm:px-6 text-center">
         <motion.p
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
@@ -21,7 +21,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, delay: 0.05, ease: [0.22, 1, 0.36, 1] }}
-          className="font-display font-bold text-[2.6rem] sm:text-[3.8rem] md:text-[4.6rem] leading-[1.04] tracking-[-0.04em]"
+          className="font-display font-bold text-[2.25rem] sm:text-[3.8rem] md:text-[4.6rem] leading-[1.06] sm:leading-[1.04] tracking-[-0.04em]"
         >
           Software built to run the enterprise.
         </motion.h1>
@@ -30,7 +30,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
-          className="mt-5 text-[16.5px] sm:text-[19px] leading-[1.6] text-[#66666E] dark:text-[#A7AFBE] max-w-2xl mx-auto"
+          className="mt-4 sm:mt-5 text-[15.5px] sm:text-[19px] leading-[1.6] text-[#66666E] dark:text-[#A7AFBE] max-w-2xl mx-auto"
         >
           ECHELON builds AI agents, practical ERP software, workflow automation, and{' '}
           <span className="text-[#17171A] dark:text-white font-medium">Jinvexa</span>, our live AI course platform. Connect systems, automate repetitive work, and keep every action auditable.

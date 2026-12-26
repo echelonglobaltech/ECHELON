@@ -33,6 +33,11 @@
     @apply border-border;
   }
 
+  html,
+  body {
+    overflow-x: clip;
+  }
+
   html {
     scroll-behavior: smooth;
     scroll-padding-top: 76px;
@@ -78,6 +83,13 @@
   }
   .hairline-t {
     @apply border-t border-[#E5E5EA] dark:border-white/[0.09];
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
   }
 }
 

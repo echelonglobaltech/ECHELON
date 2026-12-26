@@ -48,14 +48,14 @@ export default function Navbar({ dark, onToggleTheme }) {
           <span>ECHELON</span>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-1" aria-label="Primary">
+        <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1" aria-label="Primary">
           {LINKS.map((item) => {
             const active = pathname === item.to;
             return (
               <Link
                 key={item.to}
                 to={item.to}
-                className={`px-3.5 py-1.5 rounded-full text-[13px] transition-colors ${
+                className={`px-2.5 xl:px-3.5 py-1.5 rounded-full text-[13px] whitespace-nowrap transition-colors ${
                   active
                     ? 'text-[#17171A] dark:text-white font-semibold bg-black/[0.06] dark:bg-white/[0.1]'
                     : 'text-[#66666E] dark:text-[#A7AFBE] font-medium hover:text-[#17171A] dark:hover:text-white'
@@ -88,7 +88,7 @@ export default function Navbar({ dark, onToggleTheme }) {
             type="button"
             onClick={() => setOpen((v) => !v)}
             aria-label="Toggle menu"
-            className="md:hidden w-8 h-8 rounded-full border border-[#E5E5EA] dark:border-white/15 flex items-center justify-center"
+            className="lg:hidden w-9 h-9 rounded-full border border-[#E5E5EA] dark:border-white/15 flex items-center justify-center"
           >
             {open ? <X size={16} strokeWidth={1.6} /> : <Menu size={16} strokeWidth={1.6} />}
           </button>
@@ -103,20 +103,27 @@ export default function Navbar({ dark, onToggleTheme }) {
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.18 }}
             aria-label="Mobile"
-            className="md:hidden bg-white dark:bg-[#08090C] border-b border-[#E5E5EA] dark:border-white/10 px-6 py-5 flex flex-col gap-2"
+            className="lg:hidden bg-white dark:bg-[#08090C] border-b border-[#E5E5EA] dark:border-white/10 shadow-xl px-5 py-4 flex flex-col gap-1 max-h-[calc(100vh-3.5rem)] overflow-y-auto"
           >
-            {LINKS.map((item) => (
-              <Link
-                key={item.to}
-                to={item.to}
-                className="py-2 text-[16px] font-medium text-[#17171A] dark:text-[#F4F5F8]"
-              >
-                {item.label}
-              </Link>
-            ))}
+            {LINKS.map((item) => {
+              const active = pathname === item.to;
+              return (
+                <Link
+                  key={item.to}
+                  to={item.to}
+                  className={`py-2.5 px-3 rounded-xl text-[15.5px] font-medium transition-colors ${
+                    active
+                      ? 'bg-[#2D4EFF]/10 text-[#2D4EFF] font-semibold'
+                      : 'text-[#17171A] dark:text-[#F4F5F8] hover:bg-black/[0.04] dark:hover:bg-white/[0.06]'
+                  }`}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
             <Link
               to="/contact"
-              className="mt-2 py-2.5 rounded-full text-center bg-[#2D4EFF] text-white text-sm font-semibold"
+              className="mt-3 py-3 rounded-full text-center bg-[#2D4EFF] hover:bg-[#1E3CE0] text-white text-[14.5px] font-semibold transition-colors"
             >
               Book a Demo
             </Link>

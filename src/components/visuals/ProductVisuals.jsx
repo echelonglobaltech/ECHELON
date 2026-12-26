@@ -34,17 +34,17 @@ export function HeroPlatformVisual() {
   return (
     <div className="w-full rounded-[24px] border border-[#E5E5EA] dark:border-white/[0.1] bg-white dark:bg-[#11131A] shadow-[0_32px_90px_-24px_rgba(17,18,22,0.14)] dark:shadow-[0_36px_100px_-24px_rgba(0,0,0,0.65)] ring-1 ring-inset ring-black/[0.03] dark:ring-white/[0.05] overflow-hidden text-left">
       {/* Window chrome + interactive switcher */}
-      <div className="px-5 py-3 border-b border-[#E5E5EA] dark:border-white/[0.08] bg-[#F5F5F7]/80 dark:bg-[#08090C]/80 flex flex-wrap items-center justify-between gap-3">
+      <div className="px-4 sm:px-5 py-3 border-b border-[#E5E5EA] dark:border-white/[0.08] bg-[#F5F5F7]/80 dark:bg-[#08090C]/80 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5 sm:gap-3">
         <div className="flex items-center gap-2">
           <span className="w-2.5 h-2.5 rounded-full bg-[#D1D5DB] dark:bg-white/20" />
           <span className="w-2.5 h-2.5 rounded-full bg-[#D1D5DB] dark:bg-white/20" />
           <span className="w-2.5 h-2.5 rounded-full bg-[#D1D5DB] dark:bg-white/20" />
-          <span className="ml-2.5 font-mono text-[11px] text-[#66666E] dark:text-[#A7AFBE]">
+          <span className="ml-2 font-mono text-[11px] text-[#66666E] dark:text-[#A7AFBE]">
             echelon.workspace
           </span>
         </div>
 
-        <div className="flex items-center gap-1 rounded-full bg-black/[0.04] dark:bg-white/[0.06] p-1">
+        <div className="flex items-center gap-1 rounded-full bg-black/[0.04] dark:bg-white/[0.06] p-1 w-full sm:w-auto overflow-x-auto no-scrollbar">
           {HERO_TABS.map((t) => {
             const active = tab === t.id;
             return (
@@ -52,7 +52,7 @@ export function HeroPlatformVisual() {
                 key={t.id}
                 type="button"
                 onClick={() => setTab(t.id)}
-                className={`relative px-3 py-1 rounded-full text-[11.5px] font-medium transition-colors ${
+                className={`relative px-3 py-1.5 sm:py-1 rounded-full text-[11.5px] font-medium whitespace-nowrap shrink-0 transition-colors ${
                   active
                     ? 'text-[#17171A] dark:text-white'
                     : 'text-[#66666E] dark:text-[#A7AFBE] hover:text-[#17171A] dark:hover:text-white'
@@ -82,7 +82,7 @@ export function HeroPlatformVisual() {
         >
           {tab === 'overview' && (
             <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#E5E5EA] dark:divide-white/[0.08]">
-              <div className="p-6 sm:p-7 flex flex-col justify-between">
+              <div className="p-5 sm:p-7 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-4">
                     <div className="w-9 h-9 rounded-xl bg-[#2D4EFF]/10 text-[#2D4EFF] flex items-center justify-center">
@@ -111,7 +111,7 @@ export function HeroPlatformVisual() {
                 </div>
               </div>
 
-              <div className="p-6 sm:p-7 flex flex-col justify-between">
+              <div className="p-5 sm:p-7 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-4">
                     <div className="w-9 h-9 rounded-xl bg-[#2D4EFF]/10 text-[#2D4EFF] flex items-center justify-center">
@@ -138,7 +138,7 @@ export function HeroPlatformVisual() {
                 </div>
               </div>
 
-              <div className="p-6 sm:p-7 flex flex-col justify-between">
+              <div className="p-5 sm:p-7 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-4">
                     <div className="w-9 h-9 rounded-xl bg-[#2D4EFF]/10 text-[#2D4EFF] flex items-center justify-center">
