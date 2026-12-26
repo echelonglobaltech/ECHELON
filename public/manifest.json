@@ -1,0 +1,15 @@
+{
+  "name": "ECHELON · AI Agents & Enterprise ERP Platform",
+  "short_name": "ECHELON",
+  "description": "Autonomous AI agentic applications and intelligent ERP software systems for modern enterprises.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050811",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "logo.png",
+      "type": "image/png"
+    }
+  ]
+}

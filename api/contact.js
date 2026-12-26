@@ -1,10 +1,25 @@
+function esc(value) {
+  return String(value ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 module.exports = async function handler(req, res) {
-  // Only allow POST requests
   if (req.method !== 'POST') {
     return res.status(405).json({ error: 'Method not allowed' });
   }
 
-  const { name, email, phone, project_type, message } = req.body;
+  const { name = '', email = '', phone = '', project_type = 'general', message = '' } = req.body || {};
+
+  if (!String(name).trim() || !String(email).trim() || !String(message).trim()) {
+    return res.status(400).json({ error: 'Name, email, and message are required.' });
+  }
+
+  const safeType = String(project_type).trim() || 'general';
+  const safeMessage = esc(message).replace(/\n/g, '<br>');
 
   try {
     const response = await fetch('https://api.brevo.com/v3/smtp/email', {
@@ -12,35 +27,32 @@ module.exports = async function handler(req, res) {
       headers: {
         'Accept': 'application/json',
         'Content-Type': 'application/json',
-        'api-key': process.env.BREVO_API_KEY 
+        'api-key': process.env.BREVO_API_KEY
       },
       body: JSON.stringify({
-        // ⚠️ CRITICAL: The email address below MUST be verified in your Brevo account!
-        sender: { email: "echelonglobaltech@gmail.com", name: "ECHELON Website" }, 
-        to: [{ email: "echelonglobaltech@gmail.com", name: "ECHELON Team" }],
-        replyTo: { email: email, name: name },
-        subject: `New Enquiry: ${project_type.toUpperCase()} — ${name}`,
+        sender: { email: 'echelonglobaltech@gmail.com', name: 'ECHELON AI Platform' },
+        to: [{ email: 'echelonglobaltech@gmail.com', name: 'ECHELON Team' }],
+        replyTo: { email: String(email).trim(), name: String(name).trim() },
+        subject: `New Demo Enquiry: ${safeType.toUpperCase()} — ${String(name).trim()}`,
         htmlContent: `
-          <h3>New Project Enquiry</h3>
-          <p><strong>Name:</strong> ${name}</p>
-          <p><strong>Email:</strong> ${email}</p>
-          <p><strong>Phone:</strong> ${phone}</p>
-          <p><strong>Level:</strong> ${project_type}</p>
-          <p><strong>Brief:</strong><br/> ${message.replace(/\n/g, '<br>')}</p>
+          <h3>New Enterprise Demo / Product Enquiry</h3>
+          <p><strong>Name:</strong> ${esc(name)}</p>
+          <p><strong>Email:</strong> ${esc(email)}</p>
+          <p><strong>Phone:</strong> ${esc(phone)}</p>
+          <p><strong>Interest:</strong> ${esc(safeType)}</p>
+          <p><strong>Brief:</strong><br/>${safeMessage}</p>
         `
       })
     });
 
     if (response.ok) {
       return res.status(200).json({ success: true });
-    } else {
-      // If Brevo rejects it, this will print the EXACT reason in your Vercel Logs
-      const errorData = await response.json();
-      console.error("BREVO REJECTED THE EMAIL:", errorData); 
-      return res.status(response.status).json({ error: errorData });
     }
+    const errorData = await response.json();
+    console.error('BREVO REJECTED THE EMAIL:', errorData);
+    return res.status(response.status).json({ error: errorData });
   } catch (error) {
-    console.error("SERVER CRASHED:", error);
+    console.error('SERVER CRASHED:', error);
     return res.status(500).json({ error: 'Failed to send email' });
   }
 };

@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    @apply bg-[#F8F8F6] text-[#111216] transition-colors duration-300;
+  }
+
+  html.dark body {
+    @apply bg-[#0C0D10] text-[#F5F5F7];
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.03em;
+  }
+}
+
+@layer utilities {
+  .surface-light {
+    @apply bg-white border border-[#E6E8EC] dark:bg-[#14161B] dark:border-white/10;
+  }
+
+  .surface-dark {
+    @apply bg-[#14161B] border border-white/10 text-[#F5F5F7];
+  }
+
+  .hairline-b {
+    @apply border-b border-[#E6E8EC] dark:border-white/10;
+  }
+
+  .hairline-t {
+    @apply border-t border-[#E6E8EC] dark:border-white/10;
+  }
+
+  .muted-ink {
+    @apply text-[#5C606B] dark:text-[#9CA3AF];
+  }
+}
+
+/* Subtle architectural grid for hero stage / architecture */
+.arch-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(17, 18, 22, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 18, 22, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+html.dark .arch-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+}
