@@ -21,9 +21,9 @@ export default function Hero() {
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, delay: 0.05, ease: [0.22, 1, 0.36, 1] }}
-          className="font-display font-bold text-[2.3rem] sm:text-[3.4rem] md:text-[4.15rem] leading-[1.06] tracking-[-0.038em] max-w-4xl mx-auto"
+          className="font-display font-bold text-[2.6rem] sm:text-[3.8rem] md:text-[4.6rem] leading-[1.04] tracking-[-0.04em]"
         >
-          Automate finance and operations workflows — with human approvals built in.
+          Software built to run the enterprise.
         </motion.h1>
 
         <motion.p
