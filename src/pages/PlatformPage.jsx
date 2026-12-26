@@ -5,6 +5,7 @@ import { Breadcrumb } from '@/components/ui/breadcrumb';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import AgentOrchestrationDiagram from '@/components/diagrams/AgentOrchestrationDiagram';
+import { AgentOsFlowVisual } from '@/components/visuals/ProductVisuals';
 
 export default function PlatformPage() {
   return (
@@ -12,25 +13,18 @@ export default function PlatformPage() {
       <div className="max-w-7xl mx-auto">
         <Breadcrumb items={[{ label: 'Platform' }]} />
 
-        {/* Matched Brand Hero Banner */}
-        <div className="relative rounded-[24px] overflow-hidden bg-[#08090C] text-[#F4F5F8] mb-12 border border-white/[0.08]">
-          <img
-            src="/images/agentos-sphere.png"
-            alt="Echelon AgentOS dark titanium sphere"
-            className="hidden md:block absolute right-0 top-0 h-full w-[52%] object-cover object-center opacity-90 select-none"
-          />
-          <div className="hidden md:block absolute inset-0 bg-gradient-to-r from-[#08090C] via-[#08090C]/92 to-transparent pointer-events-none" />
-          <div className="hidden md:block absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#08090C] to-transparent pointer-events-none" />
-          <div className="relative z-10 p-8 sm:p-12 md:py-16 max-w-2xl">
-            <Badge variant="primary" className="bg-[#2D4EFF]/20 text-[#7C93FF] border-[#7C93FF]/30">
-              Echelon AgentOS
-            </Badge>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-14">
+          <div className="lg:col-span-6">
+            <Badge variant="primary">Echelon AgentOS</Badge>
             <h1 className="mt-4 font-display font-bold text-4xl sm:text-5xl leading-[1.06] tracking-[-0.035em]">
               Multi-agent orchestration built for enterprise reliability.
             </h1>
-            <p className="mt-4 text-base sm:text-lg text-[#A7AFBE] leading-relaxed">
+            <p className="mt-4 text-base sm:text-lg text-muted-foreground leading-relaxed">
               Coordinate planner, policy, and execution agents across typed ERP tools with replayable traces, tenant-isolated memory, and mandatory human approvals.
             </p>
+          </div>
+          <div className="lg:col-span-6">
+            <AgentOsFlowVisual />
           </div>
         </div>
 
