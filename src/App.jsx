@@ -32,6 +32,8 @@ export default function App() {
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', dark);
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', dark ? '#08090C' : '#F8F8F6');
     try {
       localStorage.setItem('echelon_theme', dark ? 'dark' : 'light');
     } catch {
