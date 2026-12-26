@@ -1,4 +1,6 @@
 import { Link } from 'react-router-dom';
+import { ArrowUpRight } from 'lucide-react';
+import { JINVEXA_URL, JINVEXA_YT_URL } from '../data/platformData.js';
 
 export default function Footer() {
   return (
@@ -15,7 +17,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="mt-4 text-[14px] leading-relaxed text-[#5C606B] dark:text-[#9CA3AF] max-w-sm">
-              Enterprise AI platform engineering autonomous AI agents, AI-native ERP applications, workflow automations, and digital transformation systems.
+              Enterprise AI platform engineering autonomous AI agents, AI-native ERP applications, workflow automations, and Jinvexa Learning Cloud.
             </p>
           </div>
 
@@ -24,22 +26,40 @@ export default function Footer() {
               Platform
             </h4>
             <ul className="space-y-2.5 text-[14px] text-[#5C606B] dark:text-[#9CA3AF]">
+              <li><a href="/#jinvexa" className="hover:text-[#111216] dark:hover:text-white">Jinvexa Cloud</a></li>
               <li><a href="/#agentos" className="hover:text-[#111216] dark:hover:text-white">AgentOS</a></li>
               <li><a href="/#erp-core" className="hover:text-[#111216] dark:hover:text-white">ERP Core</a></li>
               <li><a href="/#automations" className="hover:text-[#111216] dark:hover:text-white">Automation Studio</a></li>
-              <li><a href="/#console" className="hover:text-[#111216] dark:hover:text-white">Agent Simulator</a></li>
             </ul>
           </div>
 
           <div className="lg:col-span-3">
             <h4 className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#5C606B] dark:text-[#9CA3AF] mb-4">
-              Products
+              Live Products
             </h4>
             <ul className="space-y-2.5 text-[14px] text-[#5C606B] dark:text-[#9CA3AF]">
+              <li>
+                <a
+                  href={JINVEXA_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-[#2D4EFF] font-medium hover:underline"
+                >
+                  Jinvexa Learning Cloud <ArrowUpRight size={13} />
+                </a>
+              </li>
+              <li>
+                <a
+                  href={JINVEXA_YT_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 hover:text-[#111216] dark:hover:text-white"
+                >
+                  Jinvexa YouTube <ArrowUpRight size={13} />
+                </a>
+              </li>
               <li><a href="/#products" className="hover:text-[#111216] dark:hover:text-white">Finance &amp; AP Autopilot</a></li>
               <li><a href="/#products" className="hover:text-[#111216] dark:hover:text-white">Supply Chain AI</a></li>
-              <li><a href="/#products" className="hover:text-[#111216] dark:hover:text-white">Enterprise Copilot</a></li>
-              <li><a href="/#products" className="hover:text-[#111216] dark:hover:text-white">Jinvexa Learning Cloud</a></li>
             </ul>
           </div>
 
@@ -58,7 +78,7 @@ export default function Footer() {
 
         <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-[13px] text-[#5C606B] dark:text-[#9CA3AF]">
           <span>&copy; 2026 ECHELON Global Tech. All rights reserved.</span>
-          <span className="font-mono text-[11.5px]">AI Agents · ERP Systems · Automations</span>
+          <span className="font-mono text-[11.5px]">www.echelontech.online · jinvexa.echelontech.online</span>
         </div>
       </div>
     </footer>

@@ -5,13 +5,14 @@ import ProductShowcase from '../components/ProductShowcase.jsx';
 import ProductBentoGrid from '../components/ProductBentoGrid.jsx';
 import AgentConsole from '../components/AgentConsole.jsx';
 import ArchitectureSection from '../components/ArchitectureSection.jsx';
+import TrustSection from '../components/TrustSection.jsx';
 import SolutionsSection from '../components/SolutionsSection.jsx';
 import PricingSection from '../components/PricingSection.jsx';
 import FaqAccordion from '../components/FaqAccordion.jsx';
 import ContactSection from '../components/ContactSection.jsx';
 
 export default function HomePage() {
-  const [selectedTrack, setSelectedTrack] = useState('erp_core');
+  const [selectedTrack, setSelectedTrack] = useState('jinvexa');
 
   const handleSelectTier = (trackValue) => {
     setSelectedTrack(trackValue);
@@ -20,13 +21,14 @@ export default function HomePage() {
   };
 
   return (
-    <main>
+    <main id="main-content">
       <Hero />
       <MetricsStrip />
       <ProductShowcase />
       <ProductBentoGrid />
       <AgentConsole />
       <ArchitectureSection />
+      <TrustSection />
       <SolutionsSection />
       <PricingSection onSelectTier={handleSelectTier} />
       <FaqAccordion />

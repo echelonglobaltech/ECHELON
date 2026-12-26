@@ -65,15 +65,27 @@ export default function ProductBentoGrid() {
                 initial={{ opacity: 0, y: 14 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.3 }}
-                className={`${active === 'All' ? item.span : ''} group rounded-[24px] p-7 border border-[#E6E8EC] dark:border-white/10 bg-[#F8F8F6] dark:bg-[#14161B] hover:border-[#2D4EFF]/45 transition-all flex flex-col`}
+                className={`${active === 'All' ? item.span : ''} group rounded-[24px] p-7 border transition-all flex flex-col ${
+                  item.live
+                    ? 'border-[#2D4EFF]/40 bg-[#F8F8F6] dark:bg-[#14161B] shadow-soft'
+                    : 'border-[#E6E8EC] dark:border-white/10 bg-[#F8F8F6] dark:bg-[#14161B] hover:border-[#2D4EFF]/45'
+                }`}
               >
                 <div className="flex items-center justify-between mb-6">
                   <div className="w-11 h-11 rounded-2xl bg-white dark:bg-[#0C0D10] border border-[#E6E8EC] dark:border-white/10 flex items-center justify-center text-[#2D4EFF]">
                     <Icon size={20} strokeWidth={1.6} />
                   </div>
-                  <span className="font-mono text-[11px] uppercase tracking-[0.05em] text-[#5C606B] dark:text-[#9CA3AF]">
-                    {item.category}
-                  </span>
+                  <div className="flex items-center gap-2">
+                    {item.live && (
+                      <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#10B981]/10 text-[#059669] dark:text-[#10B981] font-mono text-[10.5px] font-semibold border border-[#10B981]/25">
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#10B981]" />
+                        LIVE
+                      </span>
+                    )}
+                    <span className="font-mono text-[11px] uppercase tracking-[0.05em] text-[#5C606B] dark:text-[#9CA3AF]">
+                      {item.category}
+                    </span>
+                  </div>
                 </div>
 
                 <h3 className="font-display font-bold text-[21px] text-[#111216] dark:text-[#F5F5F7]">
@@ -94,13 +106,25 @@ export default function ProductBentoGrid() {
                       </span>
                     ))}
                   </div>
-                  <a
-                    href="#contact"
-                    className="inline-flex items-center gap-1 text-[13px] font-semibold text-[#111216] dark:text-[#F5F5F7] group-hover:text-[#2D4EFF] transition-colors"
-                  >
-                    Learn more
-                    <ArrowUpRight size={14} strokeWidth={1.8} />
-                  </a>
+                  {item.url ? (
+                    <a
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-[13px] font-semibold text-[#2D4EFF] hover:underline"
+                    >
+                      {item.ctaLabel || 'Open'}
+                      <ArrowUpRight size={14} strokeWidth={2} />
+                    </a>
+                  ) : (
+                    <a
+                      href="#contact"
+                      className="inline-flex items-center gap-1 text-[13px] font-semibold text-[#111216] dark:text-[#F5F5F7] group-hover:text-[#2D4EFF] transition-colors"
+                    >
+                      Learn more
+                      <ArrowUpRight size={14} strokeWidth={1.8} />
+                    </a>
+                  )}
                 </div>
               </motion.article>
             );

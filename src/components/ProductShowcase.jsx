@@ -61,15 +61,43 @@ export default function ProductShowcase() {
                   ))}
                 </ul>
 
-                <a
-                  href="#contact"
-                  className={`mt-9 inline-flex items-center gap-1.5 text-[14.5px] font-semibold hover:text-[#2D4EFF] transition-colors ${
-                    isDarkBand ? 'text-white' : 'text-[#111216] dark:text-white'
-                  }`}
-                >
-                  Schedule a walkthrough
-                  <ArrowUpRight size={16} strokeWidth={1.8} />
-                </a>
+                <div className="mt-9 flex flex-wrap items-center gap-4">
+                  {pillar.liveUrl ? (
+                    <a
+                      href={pillar.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 px-6 py-3 rounded-full bg-[#2D4EFF] hover:bg-[#1E3CE0] text-white text-[14px] font-semibold transition-colors"
+                    >
+                      {pillar.liveLabel || 'Open Live Product'}
+                      <ArrowUpRight size={16} strokeWidth={2} />
+                    </a>
+                  ) : (
+                    <a
+                      href="#contact"
+                      className={`inline-flex items-center gap-1.5 text-[14.5px] font-semibold hover:text-[#2D4EFF] transition-colors ${
+                        isDarkBand ? 'text-white' : 'text-[#111216] dark:text-white'
+                      }`}
+                    >
+                      Schedule a walkthrough
+                      <ArrowUpRight size={16} strokeWidth={1.8} />
+                    </a>
+                  )}
+
+                  {pillar.secondaryUrl && (
+                    <a
+                      href={pillar.secondaryUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`inline-flex items-center gap-1.5 text-[14px] font-semibold hover:text-[#2D4EFF] transition-colors ${
+                        isDarkBand ? 'text-[#D1D5DB]' : 'text-[#5C606B] dark:text-[#D1D5DB]'
+                      }`}
+                    >
+                      {pillar.secondaryLabel}
+                      <ArrowUpRight size={15} strokeWidth={1.8} />
+                    </a>
+                  )}
+                </div>
               </motion.div>
 
               <motion.div
@@ -96,9 +124,32 @@ export default function ProductShowcase() {
                     <span>{pillar.visual.header}</span>
                     <span className="inline-flex items-center gap-1.5 text-[#10B981]">
                       <span className="w-1.5 h-1.5 rounded-full bg-[#10B981]" />
-                      Healthy
+                      {pillar.visual.badge || 'Healthy'}
                     </span>
                   </div>
+
+                  {pillar.visual.formatMix && (
+                    <div className="mb-5">
+                      <div className="flex h-2.5 w-full overflow-hidden rounded-full bg-white/10">
+                        {pillar.visual.formatMix.map((seg) => (
+                          <div
+                            key={seg.label}
+                            className={seg.color}
+                            style={{ width: `${seg.pct}%` }}
+                            title={`${seg.label}: ${seg.pct}%`}
+                          />
+                        ))}
+                      </div>
+                      <div className="mt-2.5 flex flex-wrap gap-x-4 gap-y-1 text-[11.5px] font-mono text-[#9CA3AF]">
+                        {pillar.visual.formatMix.map((seg) => (
+                          <span key={seg.label} className="inline-flex items-center gap-1.5">
+                            <span className={`w-2 h-2 rounded-full ${seg.color}`} />
+                            {seg.label} ({seg.pct}%)
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  )}
 
                   <div className="space-y-3">
                     {pillar.visual.rows.map((row) => (

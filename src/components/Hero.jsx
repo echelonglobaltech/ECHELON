@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowRight, CheckCircle2, Sparkles } from 'lucide-react';
-import { HERO_SCENARIOS } from '../data/platformData.js';
+import { ArrowRight, ArrowUpRight, CheckCircle2, Sparkles } from 'lucide-react';
+import { HERO_SCENARIOS, JINVEXA_URL } from '../data/platformData.js';
 
 export default function Hero() {
   const [activeId, setActiveId] = useState(HERO_SCENARIOS[0].id);
@@ -11,15 +11,20 @@ export default function Hero() {
     <section id="platform" className="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden arch-grid-bg">
       <div className="max-w-7xl mx-auto px-6">
         <div className="max-w-4xl mx-auto text-center">
-          <motion.div
+          <motion.a
+            href={JINVEXA_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white dark:bg-[#14161B] border border-[#E6E8EC] dark:border-white/10 text-[12.5px] font-medium text-[#5C606B] dark:text-[#9CA3AF] shadow-sm mb-7"
+            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white dark:bg-[#14161B] border border-[#E6E8EC] dark:border-white/10 text-[12.5px] font-medium text-[#111216] dark:text-[#F5F5F7] hover:border-[#2D4EFF]/50 shadow-sm mb-7 transition-colors"
           >
             <span className="w-1.5 h-1.5 rounded-full bg-[#10B981] animate-pulse" />
-            <span>Autonomous Enterprise Intelligence</span>
-          </motion.div>
+            <span>Live in Production:</span>
+            <span className="font-semibold text-[#2D4EFF]">Jinvexa Learning Cloud</span>
+            <ArrowUpRight size={13} className="text-[#2D4EFF]" />
+          </motion.a>
 
           <motion.h1
             initial={{ opacity: 0, y: 18 }}
@@ -36,7 +41,7 @@ export default function Hero() {
             transition={{ duration: 0.55, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
             className="mt-6 text-[17px] sm:text-[19px] leading-[1.6] text-[#5C606B] dark:text-[#9CA3AF] max-w-2xl mx-auto"
           >
-            ECHELON builds AI-native ERP applications, autonomous AI agents, AI products, and workflow automations engineered for measurable digital transformation.
+            ECHELON builds AI-native ERP applications, autonomous AI agents, workflow automations, and <span className="text-[#111216] dark:text-[#F5F5F7] font-medium">Jinvexa</span>—our flagship AI learning platform live in production.
           </motion.p>
 
           <motion.div
@@ -46,17 +51,20 @@ export default function Hero() {
             className="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3.5"
           >
             <a
+              href={JINVEXA_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#2D4EFF] hover:bg-[#1E3CE0] text-white text-[15px] font-semibold transition-all shadow-soft"
+            >
+              Launch Jinvexa
+              <ArrowUpRight size={16} strokeWidth={2} />
+            </a>
+            <a
               href="#contact"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#111216] dark:bg-[#F5F5F7] text-white dark:text-[#111216] text-[15px] font-semibold hover:bg-[#2D4EFF] dark:hover:bg-[#2D4EFF] dark:hover:text-white transition-all shadow-soft"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#111216] dark:bg-[#F5F5F7] text-white dark:text-[#111216] text-[15px] font-semibold hover:opacity-90 transition-all"
             >
               Book a Live Demo
               <ArrowRight size={16} strokeWidth={1.8} />
-            </a>
-            <a
-              href="#agentos"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full border border-[#E6E8EC] dark:border-white/15 bg-white/80 dark:bg-[#14161B]/80 text-[#111216] dark:text-[#F5F5F7] text-[15px] font-semibold hover:border-[#2D4EFF]/40 transition-colors"
-            >
-              Explore AgentOS
             </a>
           </motion.div>
         </div>
@@ -68,7 +76,6 @@ export default function Hero() {
           transition={{ duration: 0.65, delay: 0.28, ease: [0.22, 1, 0.36, 1] }}
           className="mt-14 md:mt-16 max-w-5xl mx-auto rounded-[26px] border border-[#E6E8EC] dark:border-white/10 bg-white dark:bg-[#14161B] shadow-lift dark:shadow-dark overflow-hidden"
         >
-          {/* Window chrome */}
           <div className="px-5 py-3.5 hairline-b flex flex-wrap items-center justify-between gap-3 bg-[#F8F8F6]/70 dark:bg-[#0C0D10]/60">
             <div className="flex items-center gap-2">
               <span className="w-2.5 h-2.5 rounded-full bg-[#E6E8EC] dark:bg-white/20" />
@@ -149,7 +156,18 @@ export default function Hero() {
 
               <div className="mt-5 pt-4 hairline-t flex flex-wrap items-center justify-between gap-2 text-[12.5px] font-mono text-[#5C606B] dark:text-[#9CA3AF]">
                 <span>{scenario.outcome}</span>
-                <span>Human-in-the-loop guardrails active</span>
+                {scenario.id === 'jinvexa' ? (
+                  <a
+                    href={JINVEXA_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[#2D4EFF] hover:underline inline-flex items-center gap-1 font-medium"
+                  >
+                    Open jinvexa.echelontech.online <ArrowUpRight size={13} />
+                  </a>
+                ) : (
+                  <span>Human-in-the-loop guardrails active</span>
+                )}
               </div>
             </motion.div>
           </AnimatePresence>
