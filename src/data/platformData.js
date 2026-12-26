@@ -1,4 +1,22 @@
+export const JINVEXA_URL = 'https://jinvexa.echelontech.online/';
+export const JINVEXA_YT_URL = 'https://www.youtube.com/@jinvexa-edu';
+
 export const HERO_SCENARIOS = [
+  {
+    id: 'jinvexa',
+    label: 'Jinvexa Course AI',
+    runId: 'run_8540',
+    agent: 'Jinvexa Learning Cloud',
+    prompt: 'Transform our 40-page Warehouse Safety SOP into a 6-lesson course with audio, 1080p video, and assessments.',
+    steps: [
+      { title: 'Ingested & safety-audited source SOP', tool: 'jinvexa.docs.audit_and_plan', ms: '185 ms' },
+      { title: 'Generated balanced Text, Audio & Video plan', tool: 'jinvexa.curriculum.design', ms: '240 ms' },
+      { title: 'Narrated lessons with Andrew & Ava voices', tool: 'jinvexa.media.synthesize', ms: '310 ms' },
+      { title: 'Published to multi-tenant org workspace', tool: 'jinvexa.org.publish_course', ms: '112 ms' },
+    ],
+    total: '847 ms',
+    outcome: 'Live at jinvexa.echelontech.online · Multi-format course ready',
+  },
   {
     id: 'invoice',
     label: 'Invoice Reconciliation',
@@ -47,13 +65,46 @@ export const HERO_SCENARIOS = [
 ];
 
 export const METRICS = [
+  { value: 'Live', label: 'Jinvexa Learning Cloud', sub: 'Production multi-agent AI platform running at jinvexa.echelontech.online' },
   { value: '94%', label: 'Autonomous Resolution', sub: 'Routine back-office exceptions handled with zero re-keying' },
   { value: '< 180ms', label: 'Policy Latency', sub: 'Deterministic guardrails checked before every ERP tool call' },
   { value: 'SOC 2', label: 'Ready Architecture', sub: 'Tenant isolation, RBAC, vault secrets, and immutable audit logs' },
-  { value: 'Zero', label: 'Downtime ERP Sync', sub: 'Bi-directional adapters for legacy SQL, REST, and modern suites' },
 ];
 
 export const FLAGSHIP_PILLARS = [
+  {
+    id: 'jinvexa',
+    tag: 'Live in Production · Flagship AI Product',
+    title: 'Jinvexa Learning Cloud',
+    subtitle: 'Turn documents and SOPs into interactive multi-format courses.',
+    description:
+      'Built on ECHELON’s multi-agent stack, Jinvexa automatically transforms internal handbooks, PDFs, and technical docs into structured courses combining reading modules, Andrew & Ava voice narration, 1080p 30fps animated video lessons, RAG tutoring, and org analytics.',
+    highlights: [
+      'Multi-tenant org workspaces with custom branding & role dashboards',
+      'Intelligent format balancing across Text, Audio, and 1080p Video lessons',
+      'Grounded AI Tutor, assessments, automated YouTube series & analytics',
+    ],
+    theme: 'dark',
+    liveUrl: JINVEXA_URL,
+    liveLabel: 'Launch Jinvexa',
+    secondaryUrl: JINVEXA_YT_URL,
+    secondaryLabel: 'Watch @jinvexa-edu',
+    visual: {
+      header: 'jinvexa.echelontech.online / live',
+      badge: 'Production',
+      formatMix: [
+        { label: '1080p Video', pct: 45, color: 'bg-[#2D4EFF]' },
+        { label: 'Audio (Andrew & Ava)', pct: 30, color: 'bg-[#10B981]' },
+        { label: 'Interactive Text', pct: 25, color: 'bg-[#7C93FF]' },
+      ],
+      rows: [
+        { k: 'Org Workspaces', v: 'Multi-tenant · Branded', ok: true },
+        { k: 'AI Tutor (RAG)', v: 'Source-cited · Scoped', ok: true },
+        { k: 'Video Studio', v: '1920×1080 · 30 fps', ok: true },
+        { k: 'Daily Automation', v: 'Scheduled publishing', ok: true },
+      ],
+    },
+  },
   {
     id: 'agentos',
     tag: 'Flagship Runtime',
@@ -66,9 +117,10 @@ export const FLAGSHIP_PILLARS = [
       'Model-agnostic routing across hosted or private open-weight models',
       'Replayable execution traces with per-step latency and cost telemetry',
     ],
-    theme: 'dark',
+    theme: 'light',
     visual: {
       header: 'agentos / orchestrator.runtime',
+      badge: 'Healthy',
       rows: [
         { k: 'Planner Agent', v: 'Active · 4 steps', ok: true },
         { k: 'Policy Verifier', v: 'Zero violations', ok: true },
@@ -89,9 +141,10 @@ export const FLAGSHIP_PILLARS = [
       'Warehouse, batch tracking, BOM costing, and vendor management',
       'Executive command dashboards with natural-language querying',
     ],
-    theme: 'light',
+    theme: 'dark',
     visual: {
       header: 'erp-core / unified.modules',
+      badge: 'Synced',
       rows: [
         { k: 'Finance & AP/AR', v: 'Synced · Live ledger', ok: true },
         { k: 'Procurement & RFQ', v: '18 active drafts', ok: true },
@@ -112,9 +165,10 @@ export const FLAGSHIP_PILLARS = [
       'Strict schema validation between AI outputs and SQL/ERP writes',
       'Instant rollback and dead-letter queues for failed external calls',
     ],
-    theme: 'dark',
+    theme: 'light',
     visual: {
       header: 'automation / pipeline.bus',
+      badge: 'Healthy',
       rows: [
         { k: 'Inbound Trigger', v: 'Webhook · email · cron', ok: true },
         { k: 'ERP Adapter', v: 'SAP / Oracle / REST', ok: true },
@@ -127,13 +181,16 @@ export const FLAGSHIP_PILLARS = [
 
 export const BENTO_PRODUCTS = [
   {
-    id: 'finance-ap',
-    title: 'Finance & AP Autopilot',
-    category: 'Automations',
+    id: 'jinvexa',
+    title: 'Jinvexa Learning Cloud',
+    category: 'AI Products',
     span: 'lg:col-span-2',
+    live: true,
+    url: JINVEXA_URL,
+    ctaLabel: 'Open Jinvexa',
     description:
-      'End-to-end invoice OCR, 3-way PO matching, tax verification, anomaly flags, and CFO-ready voucher queues.',
-    tags: ['3-Way Match', 'Tax Compliance', 'Audit Ready'],
+      'Live production AI L&D platform converting internal SOPs and technical documents into structured multi-format courses, audio with Andrew & Ava, and 1080p animated video lessons.',
+    tags: ['Live Product', 'Multi-Tenant', '1080p Studio'],
   },
   {
     id: 'supply-chain',
@@ -154,13 +211,13 @@ export const BENTO_PRODUCTS = [
     tags: ['Hybrid RAG', 'RBAC'],
   },
   {
-    id: 'digital-transform',
-    title: 'Digital Transformation Engine',
-    category: 'AI Products',
+    id: 'finance-ap',
+    title: 'Finance & AP Autopilot',
+    category: 'Automations',
     span: 'lg:col-span-2',
     description:
-      'Modernize legacy monoliths and manual spreadsheet operations with phased API bridges, clean data models, and autonomous co-pilots.',
-    tags: ['Legacy Bridges', 'Zero Downtime', 'API Layer'],
+      'End-to-end invoice OCR, 3-way PO matching, tax verification, anomaly flags, and CFO-ready voucher queues.',
+    tags: ['3-Way Match', 'Tax Compliance', 'Audit Ready'],
   },
   {
     id: 'ops-triage',
@@ -172,13 +229,36 @@ export const BENTO_PRODUCTS = [
     tags: ['SLA Routing', 'Root Cause'],
   },
   {
-    id: 'jinvexa',
-    title: 'Jinvexa Learning Cloud',
+    id: 'digital-transform',
+    title: 'Digital Transformation Engine',
     category: 'AI Products',
     span: 'lg:col-span-2',
     description:
-      'Our flagship AI-automated L&D platform converting internal SOPs and technical documents into structured multi-format courses, audio, and 1080p video lessons.',
-    tags: ['Multi-Agent Studio', 'Multi-Tenant', '1080p Media'],
+      'Modernize legacy monoliths and manual spreadsheet operations with phased API bridges, clean data models, and autonomous co-pilots.',
+    tags: ['Legacy Bridges', 'Zero Downtime', 'API Layer'],
+  },
+];
+
+export const TRUST_PILLARS = [
+  {
+    id: 'isolation',
+    title: 'Strict Tenant Isolation',
+    desc: 'Every organization operates inside isolated data scopes, vector namespaces, and role-based access rules.',
+  },
+  {
+    id: 'hitl',
+    title: 'Human-in-the-Loop Gates',
+    desc: 'High-impact ERP postings, PO drafts, and payouts pause automatically for authorized human approval.',
+  },
+  {
+    id: 'deployment',
+    title: 'Cloud, VPC, or On-Prem',
+    desc: 'Run on our managed cloud, inside your own private VPC, or fully air-gapped for strict compliance.',
+  },
+  {
+    id: 'audit',
+    title: 'Secrets Vault & Audit Logs',
+    desc: 'Encrypted credentials management, zero secret exposure, and immutable execution traces for every agent run.',
   },
 ];
 
@@ -230,11 +310,11 @@ export const AGENT_SIMULATIONS = {
   hr: {
     name: 'HR & Onboarding',
     blueprint: 'hr.employee_onboarding.v1',
-    summary: 'Creates employee profile, assigns policy docs, and enrolls training cohorts.',
+    summary: 'Creates employee profile, assigns policy docs, and enrolls Jinvexa training cohorts.',
     steps: [
       { stage: 'Trigger', title: 'Signed offer accepted in ATS webhook', tool: 'webhook.ats.offer_signed', ms: 39 },
       { stage: 'Policy Check', title: 'Role permissions mapped to least-privilege RBAC', tool: 'guard.iam_role_matrix', ms: 47 },
-      { stage: 'ERP Tool Call', title: 'Created HRMS record & Jinvexa learning cohort', tool: 'erp.hrms.provision_user', ms: 146 },
+      { stage: 'ERP Tool Call', title: 'Created HRMS record & Jinvexa learning cohort', tool: 'jinvexa.org.provision_cohort', ms: 146 },
       { stage: 'Approval Gate', title: 'Manager notified for Day-1 equipment sign-off', tool: 'workflow.manager_confirm', ms: 34 },
       { stage: 'JSON Output', title: 'Onboarding checklist & schedule emitted', tool: 'ops.checklist.commit', ms: 27 },
     ],
@@ -242,6 +322,7 @@ export const AGENT_SIMULATIONS = {
       agent: 'hr_onboarding_agent',
       department: 'Operations',
       role_profile: 'analyst_standard',
+      jinvexa_url: 'https://jinvexa.echelontech.online/',
       jinvexa_courses_assigned: 4,
       it_ticket: 'IT-2094',
       status: 'scheduled_for_day1',
@@ -302,10 +383,10 @@ export const SOLUTIONS = [
     outcome: 'Audit-ready documentation',
   },
   {
-    industry: 'Enterprise Digital Ops',
-    before: 'Disconnected legacy tools requiring repetitive manual syncing',
-    after: 'Unified automation bus bridging SQL, ERPs, and AI agents',
-    outcome: 'Phased zero-downtime rollout',
+    industry: 'Enterprise L&D & Onboarding',
+    before: 'Static PDF handbooks & slow manual course authoring',
+    after: 'Automated SOP-to-course generation inside Jinvexa Learning Cloud',
+    outcome: 'Live at jinvexa.echelontech.online',
   },
 ];
 
@@ -330,7 +411,7 @@ export const PRICING_TIERS = [
     id: 'enterprise',
     name: 'Enterprise Platform',
     trackValue: 'erp_core',
-    tagline: 'Full modular ERP Core paired with autonomous agents.',
+    tagline: 'Full modular ERP Core paired with autonomous agents & Jinvexa.',
     price: 'Custom',
     period: 'annual platform',
     featured: true,
@@ -338,8 +419,8 @@ export const PRICING_TIERS = [
     features: [
       'Modular Finance, Procurement, Inventory & HRMS',
       'Unlimited AgentOS blueprints & copilot seats',
-      'Role-based access control, SSO & encryption',
-      'Priority SLA & continuous optimization',
+      'Includes Jinvexa Learning Cloud org workspace',
+      'Role-based access control, SSO & priority SLA',
     ],
   },
   {
@@ -362,6 +443,10 @@ export const PRICING_TIERS = [
 
 export const FAQS = [
   {
+    q: 'What is Jinvexa, and how does it connect to ECHELON?',
+    a: 'Jinvexa Learning Cloud (jinvexa.echelontech.online) is ECHELON’s live, production AI product built on the same multi-agent orchestration stack. It transforms documents and SOPs into structured multi-format courses (text, Andrew & Ava audio, and 1080p video) and integrates seamlessly into enterprise onboarding workflows.',
+  },
+  {
     q: 'Can ECHELON integrate with SAP, Oracle, NetSuite, Tally, or Odoo?',
     a: 'Yes. Automation Studio connects via REST, GraphQL, SQL adapters, and event webhooks so you can deploy autonomous AI agents directly atop your existing ERP without replacing it overnight.',
   },
@@ -372,10 +457,6 @@ export const FAQS = [
   {
     q: 'Where is our enterprise data hosted, and how is it protected?',
     a: 'Deploy on our isolated managed cloud, your own private VPC, or fully on-premise infrastructure. Every workspace enforces tenant isolation, RBAC, encrypted secrets management, and zero cross-tenant data sharing.',
-  },
-  {
-    q: 'Can we bring our own LLM providers or self-hosted models?',
-    a: 'Yes. Echelon AgentOS is model-agnostic, supporting primary/fallback routing across commercial APIs or private open-weight models for strict data-residency requirements.',
   },
   {
     q: 'How long does implementation take?',

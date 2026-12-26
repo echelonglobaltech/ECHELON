@@ -5,6 +5,9 @@ const app = express();
 const PORT = process.env.PORT || 10000;
 
 const allowedOrigins = [
+  'https://www.echelontech.online',
+  'https://echelontech.online',
+  'https://jinvexa.echelontech.online',
   'https://www.echelontech.publicvm.com',
   'https://echelontech.publicvm.com',
   'https://echelon-p6uz.onrender.com'

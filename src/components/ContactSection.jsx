@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
-import { CheckCircle2, Lock, Mail, Send } from 'lucide-react';
+import { ArrowUpRight, CheckCircle2, Lock, Mail, Send } from 'lucide-react';
+import { JINVEXA_URL } from '../data/platformData.js';
 
 const INITIAL = {
   name: '',
@@ -12,7 +13,7 @@ const INITIAL = {
 export default function ContactSection({ selectedTrack }) {
   const [form, setForm] = useState(INITIAL);
   const [errors, setErrors] = useState({});
-  const [status, setStatus] = useState('idle'); // idle | loading | success | error
+  const [status, setStatus] = useState('idle');
   const [feedback, setFeedback] = useState('');
 
   useEffect(() => {
@@ -68,8 +69,18 @@ export default function ContactSection({ selectedTrack }) {
             See ECHELON running on your workflows.
           </h2>
           <p className="mt-4 text-[16px] leading-[1.65] text-[#5C606B] dark:text-[#9CA3AF]">
-            Share which ERP modules or repetitive workflows take the most manual effort. We will tailor a focused live architecture walkthrough.
+            Share which ERP modules or repetitive workflows take the most manual effort. Want to explore our live AI platform first? Launch Jinvexa directly.
           </p>
+
+          <a
+            href={JINVEXA_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-6 inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full border border-[#2D4EFF]/40 text-[#2D4EFF] hover:bg-[#2D4EFF] hover:text-white text-[13.5px] font-semibold transition-colors"
+          >
+            Try Jinvexa Live
+            <ArrowUpRight size={15} strokeWidth={2} />
+          </a>
 
           <div className="mt-8 space-y-4 text-[14px]">
             <div className="flex items-center gap-3 text-[#111216] dark:text-[#F5F5F7]">
@@ -165,11 +176,11 @@ export default function ContactSection({ selectedTrack }) {
                     onChange={(e) => setForm({ ...form, project_type: e.target.value })}
                     className={fieldCls}
                   >
+                    <option value="jinvexa">Jinvexa Learning Cloud</option>
                     <option value="erp_core">Echelon ERP Core</option>
                     <option value="agent_os">Echelon AgentOS (AI Agents)</option>
                     <option value="finance_ap">Finance &amp; AP Autopilot</option>
                     <option value="automations">Automation Studio</option>
-                    <option value="jinvexa">Jinvexa Learning Cloud</option>
                     <option value="enterprise">Custom Digital Transformation</option>
                   </select>
                   {errors.project_type && <p className="mt-1 text-[12px] text-rose-500">{errors.project_type}</p>}
