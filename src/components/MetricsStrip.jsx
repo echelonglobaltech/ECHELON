@@ -14,7 +14,7 @@ export default function MetricsStrip() {
             transition={{ duration: 0.45, delay: idx * 0.05 }}
             className="flex flex-col"
           >
-            <span className="font-display font-bold text-[2.25rem] leading-none tracking-[-0.03em] text-[#111216] dark:text-[#F5F5F7]">
+            <span className="font-display font-bold text-[2.25rem] leading-none tracking-[-0.03em] tabular-nums text-[#111216] dark:text-[#F5F5F7]">
               {m.value}
             </span>
             <span className="mt-2.5 text-[14.5px] font-semibold text-[#111216] dark:text-[#F5F5F7]">
