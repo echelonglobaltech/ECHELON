@@ -45,7 +45,7 @@ export default function ProductBentoGrid() {
                   className={`px-4 py-2 rounded-full text-[13px] font-medium transition-all ${
                     isActive
                       ? 'bg-[#111216] dark:bg-[#F5F5F7] text-white dark:text-[#111216]'
-                      : 'border border-[#E6E8EC] dark:border-white/15 text-[#5C606B] dark:text-[#9CA3AF] hover:border-[#2D4EFF]/40'
+                      : 'border border-[#E5E5EA] dark:border-white/15 text-[#5C606B] dark:text-[#9CA3AF] hover:border-[#2D4EFF]/40'
                   }`}
                 >
                   {cat}
@@ -67,12 +67,12 @@ export default function ProductBentoGrid() {
                 transition={{ duration: 0.3 }}
                 className={`${active === 'All' ? item.span : ''} group rounded-[24px] p-7 border transition-all flex flex-col ${
                   item.live
-                    ? 'border-[#2D4EFF]/40 bg-[#F8F8F6] dark:bg-[#14161B] shadow-soft'
-                    : 'border-[#E6E8EC] dark:border-white/10 bg-[#F8F8F6] dark:bg-[#14161B] hover:border-[#2D4EFF]/45'
+                    ? 'border-[#2D4EFF]/40 bg-[#F5F5F7] dark:bg-[#11131A] shadow-soft'
+                    : 'border-[#E5E5EA] dark:border-white/10 bg-[#F5F5F7] dark:bg-[#11131A] hover:border-[#2D4EFF]/45'
                 }`}
               >
                 <div className="flex items-center justify-between mb-6">
-                  <div className="w-11 h-11 rounded-2xl bg-white dark:bg-[#0C0D10] border border-[#E6E8EC] dark:border-white/10 flex items-center justify-center text-[#2D4EFF]">
+                  <div className="w-11 h-11 rounded-2xl bg-white dark:bg-[#0C0D10] border border-[#E5E5EA] dark:border-white/10 flex items-center justify-center text-[#2D4EFF]">
                     <Icon size={20} strokeWidth={1.6} />
                   </div>
                   <div className="flex items-center gap-2">
@@ -100,7 +100,7 @@ export default function ProductBentoGrid() {
                     {item.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="px-2.5 py-1 rounded-full text-[11.5px] font-medium bg-white dark:bg-[#0C0D10] border border-[#E6E8EC] dark:border-white/10 text-[#5C606B] dark:text-[#9CA3AF]"
+                        className="px-2.5 py-1 rounded-full text-[11.5px] font-medium bg-white dark:bg-[#0C0D10] border border-[#E5E5EA] dark:border-white/10 text-[#5C606B] dark:text-[#9CA3AF]"
                       >
                         {tag}
                       </span>

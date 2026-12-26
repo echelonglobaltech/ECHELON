@@ -8,18 +8,29 @@ import AgentOrchestrationDiagram from '@/components/diagrams/AgentOrchestrationD
 
 export default function PlatformPage() {
   return (
-    <main className="pt-28 pb-24 px-6">
+    <main className="pt-24 pb-24 px-6 bg-background text-foreground">
       <div className="max-w-7xl mx-auto">
         <Breadcrumb items={[{ label: 'Platform' }]} />
 
-        <div className="max-w-3xl mb-14">
-          <Badge variant="primary">Echelon AgentOS</Badge>
-          <h1 className="mt-3 font-display font-bold text-4xl sm:text-5xl leading-[1.08]">
-            Multi-agent orchestration built for enterprise reliability.
-          </h1>
-          <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
-            Coordinate planner, policy, and execution agents across typed ERP tools with replayable traces, tenant-isolated memory, and mandatory human approvals.
-          </p>
+        {/* Matched Brand Hero Banner */}
+        <div className="relative rounded-[24px] overflow-hidden bg-[#080808] text-[#F4F5F8] mb-12 border border-white/[0.08]">
+          <img
+            src="/images/agentos-sphere.png"
+            alt="Echelon AgentOS dark titanium sphere"
+            className="hidden md:block absolute right-0 top-0 h-full w-[52%] object-cover object-center opacity-90 select-none"
+          />
+          <div className="hidden md:block absolute inset-0 bg-gradient-to-r from-[#080808] via-[#080808]/92 to-transparent pointer-events-none" />
+          <div className="relative z-10 p-8 sm:p-12 md:py-16 max-w-2xl">
+            <Badge variant="primary" className="bg-[#2D4EFF]/20 text-[#7C93FF] border-[#7C93FF]/30">
+              Echelon AgentOS
+            </Badge>
+            <h1 className="mt-4 font-display font-bold text-4xl sm:text-5xl leading-[1.06] tracking-[-0.035em]">
+              Multi-agent orchestration built for enterprise reliability.
+            </h1>
+            <p className="mt-4 text-base sm:text-lg text-[#A7AFBE] leading-relaxed">
+              Coordinate planner, policy, and execution agents across typed ERP tools with replayable traces, tenant-isolated memory, and mandatory human approvals.
+            </p>
+          </div>
         </div>
 
         <AgentOrchestrationDiagram />
@@ -52,7 +63,7 @@ export default function PlatformPage() {
           ))}
         </div>
 
-        <div className="mt-14 flex flex-wrap gap-3">
+        <div className="mt-12 flex flex-wrap gap-3">
           <Link to="/contact?product=agent_os">
             <Button variant="primary" size="lg">
               Book AgentOS Demo <ArrowRight size={16} />

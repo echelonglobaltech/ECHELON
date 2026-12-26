@@ -3,16 +3,16 @@ import { ArrowLeft } from 'lucide-react';
 
 export default function TermsPage() {
   return (
-    <main className="pt-32 pb-24 px-6 bg-[#F8F8F6] dark:bg-[#0C0D10]">
+    <main className="pt-28 pb-24 px-6 bg-background text-foreground">
       <div className="max-w-3xl mx-auto">
         <Link
           to="/"
-          className="inline-flex items-center gap-1.5 text-[13.5px] font-medium text-[#5C606B] dark:text-[#9CA3AF] hover:text-[#2D4EFF] mb-8"
+          className="inline-flex items-center gap-1.5 text-[13.5px] font-medium text-muted-foreground hover:text-[#2D4EFF] mb-8"
         >
           <ArrowLeft size={15} /> Back to home
         </Link>
 
-        <article className="rounded-[26px] p-8 sm:p-12 border border-[#E6E8EC] dark:border-white/10 bg-white dark:bg-[#14161B] shadow-soft">
+        <article className="rounded-[24px] p-8 sm:p-12 border border-border bg-card shadow-soft">
           <h1 className="font-display font-bold text-[32px] sm:text-[38px] text-[#111216] dark:text-[#F5F5F7]">
             Terms of Service
           </h1>

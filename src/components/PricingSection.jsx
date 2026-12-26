@@ -28,8 +28,8 @@ export default function PricingSection({ onSelectTier }) {
               transition={{ duration: 0.45, delay: idx * 0.05 }}
               className={`rounded-[26px] p-8 border flex flex-col ${
                 tier.featured
-                  ? 'bg-[#0C0D10] dark:bg-[#14161B] text-[#F5F5F7] border-[#2D4EFF]/60 shadow-lift dark:shadow-dark'
-                  : 'bg-[#F8F8F6] dark:bg-[#14161B]/60 text-[#111216] dark:text-[#F5F5F7] border-[#E6E8EC] dark:border-white/10'
+                  ? 'bg-[#0C0D10] dark:bg-[#11131A] text-[#F5F5F7] border-[#2D4EFF]/60 shadow-lift dark:shadow-dark'
+                  : 'bg-[#F5F5F7] dark:bg-[#11131A]/60 text-[#111216] dark:text-[#F5F5F7] border-[#E5E5EA] dark:border-white/10'
               }`}
             >
               <div className="flex items-center justify-between gap-2 mb-4">
