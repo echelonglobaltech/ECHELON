@@ -63,7 +63,7 @@ export default function RoiCalculator() {
           </div>
         </div>
 
-        <div className="lg:col-span-5 rounded-[22px] bg-[#0C0D10] text-[#F5F5F7] p-7 border border-white/10 shadow-dark">
+        <div className="lg:col-span-5 rounded-[22px] bg-[#08090C] text-[#F5F5F7] p-7 border border-white/10 shadow-dark">
           <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#9CA3AF]">
             Projected Annual Impact
           </p>

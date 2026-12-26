@@ -20,7 +20,7 @@ export default function ProductBentoGrid() {
     active === 'All' ? BENTO_PRODUCTS : BENTO_PRODUCTS.filter((p) => p.category === active);
 
   return (
-    <section id="products" className="py-24 md:py-32 bg-white dark:bg-[#0C0D10] hairline-t">
+    <section id="products" className="py-24 md:py-32 bg-white dark:bg-[#08090C] hairline-t">
       <div className="max-w-7xl mx-auto px-6">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div className="max-w-2xl">
@@ -72,7 +72,7 @@ export default function ProductBentoGrid() {
                 }`}
               >
                 <div className="flex items-center justify-between mb-6">
-                  <div className="w-11 h-11 rounded-2xl bg-white dark:bg-[#0C0D10] border border-[#E5E5EA] dark:border-white/10 flex items-center justify-center text-[#2D4EFF]">
+                  <div className="w-11 h-11 rounded-2xl bg-white dark:bg-[#08090C] border border-[#E5E5EA] dark:border-white/10 flex items-center justify-center text-[#2D4EFF]">
                     <Icon size={20} strokeWidth={1.6} />
                   </div>
                   <div className="flex items-center gap-2">
@@ -100,7 +100,7 @@ export default function ProductBentoGrid() {
                     {item.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="px-2.5 py-1 rounded-full text-[11.5px] font-medium bg-white dark:bg-[#0C0D10] border border-[#E5E5EA] dark:border-white/10 text-[#5C606B] dark:text-[#9CA3AF]"
+                        className="px-2.5 py-1 rounded-full text-[11.5px] font-medium bg-white dark:bg-[#08090C] border border-[#E5E5EA] dark:border-white/10 text-[#5C606B] dark:text-[#9CA3AF]"
                       >
                         {tag}
                       </span>

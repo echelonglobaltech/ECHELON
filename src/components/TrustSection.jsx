@@ -11,7 +11,7 @@ const ICONS = {
 
 export default function TrustSection() {
   return (
-    <section className="py-20 md:py-24 bg-[#F5F5F7] dark:bg-[#0E1016] hairline-t">
+    <section className="py-20 md:py-24 bg-[#F5F5F7] dark:bg-[#11131A] hairline-t">
       <div className="max-w-7xl mx-auto px-6">
         <div className="max-w-2xl mb-12">
           <span className="font-mono text-[11.5px] uppercase tracking-[0.08em] font-semibold text-[#2D4EFF]">
