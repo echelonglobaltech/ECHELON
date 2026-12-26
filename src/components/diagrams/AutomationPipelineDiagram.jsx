@@ -124,7 +124,7 @@ export default function AutomationPipelineDiagram() {
               transition={{ duration: 0.24 }}
               className={`rounded-2xl p-4 border flex flex-col justify-between min-h-[120px] ${
                 done
-                  ? 'bg-[#F8F8F6] dark:bg-[#0C0D10] border-[#2D4EFF]/40'
+                  ? 'bg-[#F8F8F6] dark:bg-[#08090C] border-[#2D4EFF]/40'
                   : 'bg-muted/30 border-border'
               }`}
             >

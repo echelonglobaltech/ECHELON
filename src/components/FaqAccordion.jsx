@@ -7,7 +7,7 @@ export default function FaqAccordion() {
   const [openIdx, setOpenIdx] = useState(0);
 
   return (
-    <section id="faq" className="py-24 md:py-32 bg-[#F5F5F7] dark:bg-[#0E1016] hairline-t">
+    <section id="faq" className="py-24 md:py-32 bg-[#F5F5F7] dark:bg-[#11131A] hairline-t">
       <div className="max-w-3xl mx-auto px-6">
         <div className="text-center mb-12">
           <span className="font-mono text-[11.5px] uppercase tracking-[0.08em] font-semibold text-[#2D4EFF]">

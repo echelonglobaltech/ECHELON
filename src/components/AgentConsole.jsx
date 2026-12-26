@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Check, CheckCircle2, Copy, Play, RotateCw } from 'lucide-react';
-import { AGENT_SIMULATIONS } from '../data/platformData.js';
+import { AGENT_SIMULATIONS } from '@/data/platformData';
 
 const KEYS = Object.keys(AGENT_SIMULATIONS);
 
@@ -58,7 +58,10 @@ export default function AgentConsole() {
   const totalMs = sim.steps.slice(0, visibleSteps).reduce((sum, s) => sum + s.ms, 0);
 
   return (
-    <section id="console" className="py-24 md:py-32 bg-[#0C0D10] text-[#F5F5F7]">
+    <section
+      id="console"
+      className="py-24 md:py-32 bg-[#F5F5F7] dark:bg-[#08090C] text-[#17171A] dark:text-[#F4F5F8] hairline-t"
+    >
       <div className="max-w-7xl mx-auto px-6">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div className="max-w-2xl">
@@ -68,7 +71,7 @@ export default function AgentConsole() {
             <h2 className="mt-2.5 font-display font-bold text-[2.1rem] sm:text-[2.75rem] leading-[1.1]">
               Watch an autonomous workflow execute step by step.
             </h2>
-            <p className="mt-3 text-[16px] text-[#9CA3AF]">
+            <p className="mt-3 text-[16px] text-[#66666E] dark:text-[#A7AFBE]">
               Select any blueprint below and trigger a live trace from event intake through policy verification and ERP output.
             </p>
           </div>
@@ -98,23 +101,23 @@ export default function AgentConsole() {
                   onClick={() => selectAgent(key)}
                   className={`text-left p-4 rounded-2xl border transition-all ${
                     active
-                      ? 'bg-[#11131A] border-[#2D4EFF] shadow-[0_0_0_1px_rgba(45,78,255,0.3)]'
-                      : 'bg-[#11131A]/50 border-white/10 hover:border-white/25'
+                      ? 'bg-white dark:bg-[#11131A] border-[#2D4EFF] shadow-[0_0_0_1px_rgba(45,78,255,0.28)]'
+                      : 'bg-white/70 dark:bg-[#11131A]/60 border-[#E5E5EA] dark:border-white/10 hover:border-[#2D4EFF]/40'
                   }`}
                 >
-                  <p className="text-[14.5px] font-semibold text-white">{item.name}</p>
-                  <p className="mt-1 font-mono text-[11px] text-[#9CA3AF] truncate">{item.blueprint}</p>
+                  <p className="text-[14.5px] font-semibold text-[#17171A] dark:text-white">{item.name}</p>
+                  <p className="mt-1 font-mono text-[11px] text-[#66666E] dark:text-[#A7AFBE] truncate">{item.blueprint}</p>
                 </button>
               );
             })}
           </div>
 
-          <div className="lg:col-span-9 rounded-[24px] border border-white/10 bg-[#11131A] overflow-hidden shadow-dark flex flex-col">
-            <div className="px-5 py-3.5 border-b border-white/10 flex flex-wrap items-center justify-between gap-3 bg-[#0C0D10]/60 font-mono text-[12px]">
-              <span className="text-[#D1D5DB]">{sim.blueprint}</span>
+          <div className="lg:col-span-9 rounded-[24px] border border-[#E5E5EA] dark:border-white/10 bg-white dark:bg-[#11131A] overflow-hidden shadow-soft dark:shadow-dark flex flex-col">
+            <div className="px-5 py-3.5 hairline-b flex flex-wrap items-center justify-between gap-3 bg-[#F5F5F7]/70 dark:bg-[#08090C]/70 font-mono text-[12px]">
+              <span className="text-[#17171A] dark:text-[#E5E7EB] font-medium">{sim.blueprint}</span>
               <div className="flex items-center gap-3">
-                <span className="text-[#9CA3AF]">Latency: {totalMs} ms</span>
-                <span className="inline-flex items-center gap-1.5 text-[#10B981]">
+                <span className="text-[#66666E] dark:text-[#A7AFBE]">Latency: {totalMs} ms</span>
+                <span className="inline-flex items-center gap-1.5 text-[#059669] dark:text-[#10B981]">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#10B981]" />
                   {running ? 'Executing' : 'Complete'}
                 </span>
@@ -122,39 +125,37 @@ export default function AgentConsole() {
             </div>
 
             <div className="grid grid-cols-1 xl:grid-cols-12 flex-1">
-              <div className="xl:col-span-7 p-5 sm:p-6 border-b xl:border-b-0 xl:border-r border-white/10 space-y-3">
-                <p className="text-[13.5px] text-[#9CA3AF] mb-2">{sim.summary}</p>
+              <div className="xl:col-span-7 p-5 sm:p-6 border-b xl:border-b-0 xl:border-r border-[#E5E5EA] dark:border-white/10 space-y-3">
+                <p className="text-[13.5px] text-[#66666E] dark:text-[#A7AFBE] mb-2">{sim.summary}</p>
                 {sim.steps.map((step, idx) => {
                   const done = idx < visibleSteps;
                   return (
                     <motion.div
                       key={step.stage}
                       initial={false}
-                      animate={{ opacity: done ? 1 : 0.3, x: done ? 0 : 6 }}
+                      animate={{ opacity: done ? 1 : 0.35, x: done ? 0 : 6 }}
                       transition={{ duration: 0.25 }}
                       className={`p-3.5 rounded-xl border flex items-start justify-between gap-3 ${
                         done
-                          ? 'bg-[#0C0D10]/70 border-white/10'
-                          : 'bg-[#0C0D10]/30 border-white/5'
+                          ? 'bg-[#F5F5F7] dark:bg-[#08090C]/70 border-[#E5E5EA] dark:border-white/10'
+                          : 'bg-[#F5F5F7]/40 dark:bg-[#08090C]/30 border-[#E5E5EA]/60 dark:border-white/5'
                       }`}
                     >
                       <div className="flex items-start gap-3">
                         <CheckCircle2
                           size={16}
                           strokeWidth={1.8}
-                          className={`mt-0.5 shrink-0 ${done ? 'text-[#10B981]' : 'text-[#4B5563]'}`}
+                          className={`mt-0.5 shrink-0 ${done ? 'text-[#10B981]' : 'text-[#9CA3AF]'}`}
                         />
                         <div>
-                          <div className="flex items-center gap-2">
-                            <span className="font-mono text-[10.5px] uppercase tracking-[0.06em] text-[#7C93FF]">
-                              {step.stage}
-                            </span>
-                          </div>
-                          <p className="text-[13.5px] font-medium text-white mt-0.5">{step.title}</p>
-                          <p className="font-mono text-[11px] text-[#9CA3AF] mt-0.5">{step.tool}</p>
+                          <span className="font-mono text-[10.5px] uppercase tracking-[0.06em] text-[#2D4EFF]">
+                            {step.stage}
+                          </span>
+                          <p className="text-[13.5px] font-medium text-[#17171A] dark:text-white mt-0.5">{step.title}</p>
+                          <p className="font-mono text-[11px] text-[#66666E] dark:text-[#A7AFBE] mt-0.5">{step.tool}</p>
                         </div>
                       </div>
-                      <span className="font-mono text-[11px] text-[#9CA3AF] shrink-0">
+                      <span className="font-mono text-[11px] text-[#66666E] dark:text-[#A7AFBE] shrink-0">
                         {done ? `${step.ms} ms` : '…'}
                       </span>
                     </motion.div>
@@ -162,15 +163,15 @@ export default function AgentConsole() {
                 })}
               </div>
 
-              <div className="xl:col-span-5 p-5 sm:p-6 bg-[#0C0D10]/80 flex flex-col">
+              <div className="xl:col-span-5 p-5 sm:p-6 bg-[#08090C] text-[#F4F5F8] flex flex-col">
                 <div className="flex items-center justify-between mb-3">
-                  <span className="font-mono text-[11px] uppercase tracking-[0.06em] text-[#9CA3AF]">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.06em] text-[#A7AFBE]">
                     Structured Output
                   </span>
                   <button
                     type="button"
                     onClick={copyJson}
-                    className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-white/10 text-[11.5px] font-mono text-[#D1D5DB] hover:border-white/25 transition-colors"
+                    className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-white/15 text-[11.5px] font-mono text-[#E5E7EB] hover:border-white/30 transition-colors"
                   >
                     {copied ? <Check size={12} className="text-[#10B981]" /> : <Copy size={12} />}
                     {copied ? 'Copied' : 'Copy'}

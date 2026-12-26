@@ -97,7 +97,7 @@ export default function AgentOrchestrationDiagram() {
 
   return (
     <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-stretch">
-      <Card className="xl:col-span-8 p-6 sm:p-8 overflow-x-auto bg-[#0C0D10] text-[#F5F5F7] border-white/10">
+      <Card className="xl:col-span-8 p-6 sm:p-8 overflow-x-auto bg-[#08090C] text-[#F5F5F7] border-white/10">
         <div className="flex items-center justify-between mb-6 font-mono text-xs text-[#9CA3AF]">
           <span>agentos / orchestration.flow</span>
           <Badge variant="live">
@@ -199,7 +199,7 @@ export default function AgentOrchestrationDiagram() {
               {copied ? 'Copied' : 'Copy'}
             </button>
           </div>
-          <pre className="flex-1 p-4 rounded-xl bg-[#0C0D10] text-[#E5E7EB] font-mono text-[12px] leading-relaxed overflow-x-auto">
+          <pre className="flex-1 p-4 rounded-xl bg-[#08090C] text-[#E5E7EB] font-mono text-[12px] leading-relaxed overflow-x-auto">
             {jsonText}
           </pre>
         </div>

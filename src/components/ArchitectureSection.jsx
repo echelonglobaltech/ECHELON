@@ -29,7 +29,7 @@ const LAYERS = [
 
 export default function ArchitectureSection() {
   return (
-    <section id="architecture" className="py-24 md:py-32 bg-white dark:bg-[#0C0D10] hairline-t">
+    <section id="architecture" className="py-24 md:py-32 bg-white dark:bg-[#08090C] hairline-t">
       <div className="max-w-7xl mx-auto px-6">
         <div className="max-w-2xl mb-14">
           <span className="font-mono text-[11.5px] uppercase tracking-[0.08em] font-semibold text-[#2D4EFF]">
@@ -68,7 +68,7 @@ export default function ArchitectureSection() {
                 {layer.chips.map((c) => (
                   <span
                     key={c}
-                    className="px-3 py-1 rounded-full text-[11.5px] font-mono bg-white dark:bg-[#0C0D10] border border-[#E5E5EA] dark:border-white/10 text-[#5C606B] dark:text-[#9CA3AF]"
+                    className="px-3 py-1 rounded-full text-[11.5px] font-mono bg-white dark:bg-[#08090C] border border-[#E5E5EA] dark:border-white/10 text-[#5C606B] dark:text-[#9CA3AF]"
                   >
                     {c}
                   </span>

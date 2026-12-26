@@ -4,7 +4,7 @@ import { SOLUTIONS } from '../data/platformData.js';
 
 export default function SolutionsSection() {
   return (
-    <section id="solutions" className="py-24 md:py-32 bg-[#F5F5F7] dark:bg-[#0E1016] hairline-t">
+    <section id="solutions" className="py-24 md:py-32 bg-[#F5F5F7] dark:bg-[#11131A] hairline-t">
       <div className="max-w-7xl mx-auto px-6">
         <div className="max-w-2xl mb-14">
           <span className="font-mono text-[11.5px] uppercase tracking-[0.08em] font-semibold text-[#2D4EFF]">

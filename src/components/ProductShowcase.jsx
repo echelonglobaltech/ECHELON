@@ -81,43 +81,44 @@ export default function ProductShowcase() {
       {/* ═══ TWO-UP FULL-BLEED STUDIO SHOWCASE: ERP CORE & AGENTOS ═══ */}
       <section className="p-3 bg-[#FFFFFF] dark:bg-[#08090C]">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
-          {/* ERP Core — seamless edge-to-edge full-bleed */}
-          <div className="relative h-[560px] sm:h-[600px] overflow-hidden bg-[#d4d8d9] rounded-2xl">
+          {/* ERP Core — seamless edge-to-edge full-bleed with dark-mode tone match */}
+          <div className="relative h-[560px] sm:h-[600px] overflow-hidden bg-[#d4d8d9] dark:bg-[#11131A] rounded-2xl border border-black/[0.05] dark:border-white/[0.08]">
             <img
               src="/images/erp-blocks.png"
               alt="Precision aluminum and glass blocks representing Echelon ERP Core"
-              className="absolute inset-0 w-full h-full object-cover object-[50%_72%] select-none"
+              className="absolute inset-0 w-full h-full object-cover object-[50%_72%] dark:brightness-[0.42] dark:contrast-[1.08] select-none transition-all duration-300"
             />
-            <div className="absolute inset-x-0 top-0 h-56 bg-gradient-to-b from-[#d8dbdd]/95 via-[#d8dbdd]/75 to-transparent pointer-events-none" />
-            <div className="relative z-10 p-10 sm:p-12 text-[#17171A] max-w-md">
+            <div className="absolute inset-x-0 top-0 h-56 bg-gradient-to-b from-[#d8dbdd]/95 via-[#d8dbdd]/75 to-transparent dark:from-[#08090C]/95 dark:via-[#08090C]/75 pointer-events-none" />
+            <div className="relative z-10 p-10 sm:p-12 text-[#17171A] dark:text-[#F4F5F8] max-w-md">
               <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#2D4EFF] font-semibold">
                 AI-Native ERP
               </p>
               <h2 className="mt-2 font-display font-bold text-[34px] sm:text-[42px] leading-[1.06] tracking-[-0.035em]">
                 ERP Core
               </h2>
-              <p className="mt-2 text-[16px] text-[#17171A]/80 leading-relaxed">
+              <p className="mt-2 text-[16px] text-[#17171A]/80 dark:text-[#A7AFBE] leading-relaxed">
                 Finance, Procurement, Inventory, and HRMS unified on one calm, audited ledger with zero-downtime connectors.
               </p>
               <div className="mt-5 flex items-center gap-5">
-                <Link to="/erp" className="text-[14px] font-semibold text-[#17171A] hover:text-[#2D4EFF] inline-flex items-center gap-1 transition-colors">
+                <Link to="/erp" className="text-[14px] font-semibold text-[#17171A] dark:text-white hover:text-[#2D4EFF] inline-flex items-center gap-1 transition-colors">
                   Explore ERP <ArrowUpRight size={15} />
                 </Link>
-                <Link to="/pricing" className="text-[14px] font-medium text-[#17171A]/75 hover:text-[#17171A] inline-flex items-center gap-1 transition-colors">
+                <Link to="/pricing" className="text-[14px] font-medium text-[#17171A]/75 dark:text-[#A7AFBE] hover:text-[#17171A] dark:hover:text-white inline-flex items-center gap-1 transition-colors">
                   ROI Calculator <ArrowUpRight size={14} />
                 </Link>
               </div>
             </div>
           </div>
 
-          {/* AgentOS — seamless edge-to-edge full-bleed */}
-          <div className="relative h-[560px] sm:h-[600px] overflow-hidden bg-[#080808] rounded-2xl">
+          {/* AgentOS — seamless edge-to-edge full-bleed with bottom edge dissolve */}
+          <div className="relative h-[560px] sm:h-[600px] overflow-hidden bg-[#08090C] rounded-2xl border border-white/[0.08]">
             <img
               src="/images/agentos-sphere.png"
               alt="Precision dark titanium sphere representing Echelon AgentOS"
               className="absolute inset-0 w-full h-full object-cover object-[50%_62%] select-none"
             />
-            <div className="absolute inset-x-0 top-0 h-56 bg-gradient-to-b from-[#080808]/95 via-[#080808]/75 to-transparent pointer-events-none" />
+            <div className="absolute inset-x-0 top-0 h-56 bg-gradient-to-b from-[#08090C]/95 via-[#08090C]/75 to-transparent pointer-events-none" />
+            <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#08090C] to-transparent pointer-events-none" />
             <div className="relative z-10 p-10 sm:p-12 text-[#F4F5F8] max-w-md">
               <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#7C93FF] font-semibold">
                 Orchestration Runtime

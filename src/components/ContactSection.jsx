@@ -56,10 +56,10 @@ export default function ContactSection({ selectedTrack }) {
   };
 
   const fieldCls =
-    'w-full px-4 py-3 rounded-xl border border-[#E5E5EA] dark:border-white/15 bg-[#F5F5F7] dark:bg-[#0C0D10] text-[14.5px] text-[#111216] dark:text-[#F5F5F7] placeholder:text-[#9CA3AF] focus:outline-none focus:ring-2 focus:ring-[#2D4EFF]/30 focus:border-[#2D4EFF] transition-all';
+    'w-full px-4 py-3 rounded-xl border border-[#E5E5EA] dark:border-white/15 bg-[#F5F5F7] dark:bg-[#08090C] text-[14.5px] text-[#111216] dark:text-[#F5F5F7] placeholder:text-[#9CA3AF] focus:outline-none focus:ring-2 focus:ring-[#2D4EFF]/30 focus:border-[#2D4EFF] transition-all';
 
   return (
-    <section id="contact" className="py-24 md:py-32 bg-white dark:bg-[#0C0D10] hairline-t">
+    <section id="contact" className="py-24 md:py-32 bg-white dark:bg-[#08090C] hairline-t">
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
         <div className="lg:col-span-5">
           <span className="font-mono text-[11.5px] uppercase tracking-[0.08em] font-semibold text-[#2D4EFF]">

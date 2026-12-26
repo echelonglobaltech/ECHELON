@@ -13,13 +13,14 @@ export default function PlatformPage() {
         <Breadcrumb items={[{ label: 'Platform' }]} />
 
         {/* Matched Brand Hero Banner */}
-        <div className="relative rounded-[24px] overflow-hidden bg-[#080808] text-[#F4F5F8] mb-12 border border-white/[0.08]">
+        <div className="relative rounded-[24px] overflow-hidden bg-[#08090C] text-[#F4F5F8] mb-12 border border-white/[0.08]">
           <img
             src="/images/agentos-sphere.png"
             alt="Echelon AgentOS dark titanium sphere"
             className="hidden md:block absolute right-0 top-0 h-full w-[52%] object-cover object-center opacity-90 select-none"
           />
-          <div className="hidden md:block absolute inset-0 bg-gradient-to-r from-[#080808] via-[#080808]/92 to-transparent pointer-events-none" />
+          <div className="hidden md:block absolute inset-0 bg-gradient-to-r from-[#08090C] via-[#08090C]/92 to-transparent pointer-events-none" />
+          <div className="hidden md:block absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#08090C] to-transparent pointer-events-none" />
           <div className="relative z-10 p-8 sm:p-12 md:py-16 max-w-2xl">
             <Badge variant="primary" className="bg-[#2D4EFF]/20 text-[#7C93FF] border-[#7C93FF]/30">
               Echelon AgentOS

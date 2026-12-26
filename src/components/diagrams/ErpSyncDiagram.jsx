@@ -53,7 +53,7 @@ export default function ErpSyncDiagram() {
             <line x1="0" y1="10" x2="240" y2="10" stroke="#2D4EFF" strokeWidth="2.5" strokeDasharray="8 12" className="animate-beam" />
           </svg>
 
-          <div className="w-full rounded-2xl border border-[#2D4EFF]/40 bg-[#0C0D10] text-[#F5F5F7] p-6 text-center shadow-dark">
+          <div className="w-full rounded-2xl border border-[#2D4EFF]/40 bg-[#08090C] text-[#F5F5F7] p-6 text-center shadow-dark">
             <div className="w-11 h-11 rounded-2xl bg-[#2D4EFF]/15 text-[#7C93FF] flex items-center justify-center mx-auto mb-3">
               <ArrowLeftRight size={20} strokeWidth={1.7} />
             </div>

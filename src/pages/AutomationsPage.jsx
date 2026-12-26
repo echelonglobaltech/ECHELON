@@ -19,6 +19,7 @@ export default function AutomationsPage() {
             className="hidden md:block absolute right-0 top-0 h-full w-[58%] object-cover object-center opacity-95 select-none"
           />
           <div className="hidden md:block absolute inset-0 bg-gradient-to-r from-[#08090C] via-[#08090C]/90 to-transparent pointer-events-none" />
+          <div className="hidden md:block absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#08090C] to-transparent pointer-events-none" />
           <div className="relative z-10 p-8 sm:p-12 md:py-16 max-w-2xl">
             <Badge variant="primary" className="bg-[#2D4EFF]/20 text-[#7C93FF] border-[#7C93FF]/30">
               Automation Studio

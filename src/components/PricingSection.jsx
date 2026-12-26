@@ -4,7 +4,7 @@ import { PRICING_TIERS } from '../data/platformData.js';
 
 export default function PricingSection({ onSelectTier }) {
   return (
-    <section id="pricing" className="py-24 md:py-32 bg-white dark:bg-[#0C0D10] hairline-t">
+    <section id="pricing" className="py-24 md:py-32 bg-white dark:bg-[#08090C] hairline-t">
       <div className="max-w-7xl mx-auto px-6">
         <div className="max-w-2xl mx-auto text-center mb-14">
           <span className="font-mono text-[11.5px] uppercase tracking-[0.08em] font-semibold text-[#2D4EFF]">
@@ -28,7 +28,7 @@ export default function PricingSection({ onSelectTier }) {
               transition={{ duration: 0.45, delay: idx * 0.05 }}
               className={`rounded-[26px] p-8 border flex flex-col ${
                 tier.featured
-                  ? 'bg-[#0C0D10] dark:bg-[#11131A] text-[#F5F5F7] border-[#2D4EFF]/60 shadow-lift dark:shadow-dark'
+                  ? 'bg-[#08090C] dark:bg-[#11131A] text-[#F5F5F7] border-[#2D4EFF]/60 shadow-lift dark:shadow-dark'
                   : 'bg-[#F5F5F7] dark:bg-[#11131A]/60 text-[#111216] dark:text-[#F5F5F7] border-[#E5E5EA] dark:border-white/10'
               }`}
             >
