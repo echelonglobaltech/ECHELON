@@ -42,6 +42,18 @@
     @apply bg-background text-foreground antialiased transition-colors duration-300;
   }
 
+  html:not(.dark),
+  html:not(.dark) body {
+    background-color: #F8F8F6;
+    color: #111216;
+  }
+
+  html.dark,
+  html.dark body {
+    background-color: #08090C;
+    color: #F4F5F8;
+  }
+
   html.dark body {
     background-image: radial-gradient(
       ellipse 70% 420px at 50% 0%,

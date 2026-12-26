@@ -5,7 +5,6 @@ import { Toaster } from 'sonner';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-import CommandPalette from '@/components/CommandPalette';
 
 const HomePage = lazy(() => import('@/pages/HomePage'));
 const PlatformPage = lazy(() => import('@/pages/PlatformPage'));
@@ -27,7 +26,6 @@ export default function App() {
       return false;
     }
   });
-  const [cmdOpen, setCmdOpen] = useState(false);
   const location = useLocation();
 
   useEffect(() => {
@@ -51,13 +49,6 @@ export default function App() {
     <TooltipProvider>
       <div className="min-h-screen flex flex-col">
         <Navbar
-          dark={dark}
-          onToggleTheme={() => setDark((d) => !d)}
-          onOpenSearch={() => setCmdOpen(true)}
-        />
-        <CommandPalette
-          open={cmdOpen}
-          onOpenChange={setCmdOpen}
           dark={dark}
           onToggleTheme={() => setDark((d) => !d)}
         />
