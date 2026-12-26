@@ -32,7 +32,7 @@ export default function Hero() {
           transition={{ duration: 0.55, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
           className="mt-5 text-[16.5px] sm:text-[19px] leading-[1.6] text-[#66666E] dark:text-[#A7AFBE] max-w-2xl mx-auto"
         >
-          ECHELON builds practical ERP software, workflow automation, and{' '}
+          ECHELON builds AI agents, practical ERP software, workflow automation, and{' '}
           <span className="text-[#17171A] dark:text-white font-medium">Jinvexa</span>, our live AI course platform. Connect systems, automate repetitive work, and keep every action auditable.
         </motion.p>
 
