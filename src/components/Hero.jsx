@@ -69,7 +69,7 @@ export default function Hero() {
         <img
           src="/images/hero-monolith.png"
           alt="ECHELON precision frosted glass and aluminum monolith"
-          className="dark:hidden w-full h-auto max-h-[500px] object-contain mx-auto select-none"
+          className="dark:hidden w-full h-auto max-h-[480px] object-contain mx-auto select-none"
         />
         <img
           src="/images/hero-dark.png"
