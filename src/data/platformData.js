@@ -21,7 +21,7 @@ export const HERO_SCENARIOS = [
     id: 'invoice',
     label: 'Invoice Reconciliation',
     runId: 'run_8492',
-    agent: 'Finance & AP Autopilot',
+    agent: 'Finance & AP Workflows',
     prompt: 'Reconcile INV-4821 against PO-9904, validate GST code, and queue ledger voucher.',
     steps: [
       { title: 'Parsed invoice PDF & tax lines', tool: 'erp.docs.extract_invoice', ms: '142 ms' },
@@ -68,7 +68,7 @@ export const METRICS = [
   { value: 'Live', label: 'Jinvexa Learning Cloud', sub: 'Production multi-agent AI platform running at jinvexa.echelontech.online' },
   { value: '94%', label: 'Autonomous Resolution', sub: 'Routine back-office exceptions handled with zero re-keying' },
   { value: '< 180ms', label: 'Policy Latency', sub: 'Deterministic guardrails checked before every ERP tool call' },
-  { value: 'SOC 2', label: 'Ready Architecture', sub: 'Tenant isolation, RBAC, vault secrets, and immutable audit logs' },
+  { value: 'SOC 2*', label: 'Aligned Controls', sub: '*Security controls designed around SOC 2 principles; formal certification not yet completed' },
 ];
 
 export const FLAGSHIP_PILLARS = [
@@ -212,7 +212,7 @@ export const BENTO_PRODUCTS = [
   },
   {
     id: 'finance-ap',
-    title: 'Finance & AP Autopilot',
+    title: 'Finance & AP Workflows',
     category: 'Automations',
     span: 'lg:col-span-2',
     description:

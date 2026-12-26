@@ -5,6 +5,7 @@ import { Breadcrumb } from '@/components/ui/breadcrumb';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import AgentOrchestrationDiagram from '@/components/diagrams/AgentOrchestrationDiagram';
+import AgentConsole from '@/components/AgentConsole';
 import { AgentOsFlowVisual } from '@/components/visuals/ProductVisuals';
 
 export default function PlatformPage() {
@@ -29,6 +30,10 @@ export default function PlatformPage() {
         </div>
 
         <AgentOrchestrationDiagram />
+
+        <div className="mt-14 -mx-6">
+          <AgentConsole />
+        </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-12">
           {[

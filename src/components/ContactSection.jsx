@@ -179,7 +179,7 @@ export default function ContactSection({ selectedTrack }) {
                     <option value="jinvexa">Jinvexa Learning Cloud</option>
                     <option value="erp_core">Echelon ERP Core</option>
                     <option value="agent_os">Echelon AgentOS (AI Agents)</option>
-                    <option value="finance_ap">Finance &amp; AP Autopilot</option>
+                    <option value="finance_ap">Finance &amp; AP Workflows</option>
                     <option value="automations">Automation Studio</option>
                     <option value="enterprise">Custom Digital Transformation</option>
                   </select>
