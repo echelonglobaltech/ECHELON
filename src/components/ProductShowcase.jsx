@@ -1,177 +1,145 @@
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowUpRight, Check } from 'lucide-react';
-import { FLAGSHIP_PILLARS } from '../data/platformData.js';
+import { JINVEXA_URL, JINVEXA_YT_URL } from '@/data/platformData';
 
 export default function ProductShowcase() {
   return (
     <div>
-      {FLAGSHIP_PILLARS.map((pillar, idx) => {
-        const isDarkBand = pillar.theme === 'dark';
-        const reverse = idx % 2 === 1;
-
-        return (
-          <section
-            key={pillar.id}
-            id={pillar.id}
-            className={`py-24 md:py-32 ${
-              isDarkBand
-                ? 'bg-[#090B10] text-[#F4F5F8] border-y border-white/[0.06]'
-                : 'bg-[#F8F8F6] dark:bg-[#0E1118] text-[#111216] dark:text-[#F4F5F8]'
-            }`}
+      {/* ═══ JINVEXA LEARNING CLOUD — FULL-BLEED OBSIDIAN ═══ */}
+      <section id="jinvexa" className="bg-[#000000] text-[#F4F5F8] py-20 md:py-28 border-t border-white/[0.06] overflow-hidden">
+        <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <motion.div
+            initial={{ opacity: 0, y: 18 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.25 }}
+            transition={{ duration: 0.5 }}
+            className="lg:col-span-5"
           >
-            <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.25 }}
-                transition={{ duration: 0.5 }}
-                className={`lg:col-span-6 ${reverse ? 'lg:order-2' : ''}`}
+            <p className="font-mono text-[11.5px] uppercase tracking-[0.12em] text-[#7C93FF] font-semibold">
+              Live in Production
+            </p>
+            <h2 className="mt-3 font-display font-bold text-[2.4rem] sm:text-[3.1rem] leading-[1.06] tracking-[-0.035em]">
+              Jinvexa Learning Cloud
+            </h2>
+            <p className="mt-4 text-[16.5px] leading-[1.65] text-[#A7AFBE]">
+              Any document becomes a structured course. Automated Text, Andrew &amp; Ava voice narration, 1080p 30fps animated video, assessments, and a grounded AI tutor.
+            </p>
+
+            <ul className="mt-6 space-y-2.5 text-[14.5px] text-[#E5E7EB]">
+              {[
+                'Multi-tenant org workspaces with custom branding',
+                'Balanced Text, Audio, and 1080p animated video',
+                'Scheduled YouTube series & quality audit pipeline',
+              ].map((pt) => (
+                <li key={pt} className="flex items-start gap-2.5">
+                  <Check size={16} className="text-[#10B981] mt-1 shrink-0" strokeWidth={2.2} />
+                  <span>{pt}</span>
+                </li>
+              ))}
+            </ul>
+
+            <div className="mt-8 flex flex-wrap items-center gap-4">
+              <a
+                href={JINVEXA_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-6 py-3 rounded-full bg-[#2D4EFF] hover:bg-[#1E3CE0] text-white text-[14px] font-semibold transition-colors"
               >
-                <span className="font-mono text-[11.5px] uppercase tracking-[0.08em] font-semibold text-[#2D4EFF]">
-                  {pillar.tag}
-                </span>
-                <h2 className="mt-3 font-display font-bold text-[2.2rem] sm:text-[2.85rem] leading-[1.1] tracking-[-0.03em]">
-                  {pillar.title}
-                </h2>
-                <p
-                  className={`mt-3 text-[18px] font-medium ${
-                    isDarkBand ? 'text-[#E5E7EB]' : 'text-[#111216] dark:text-[#E5E7EB]'
-                  }`}
-                >
-                  {pillar.subtitle}
-                </p>
-                <p
-                  className={`mt-4 text-[16px] leading-[1.65] ${
-                    isDarkBand ? 'text-[#9CA3AF]' : 'text-[#5C606B] dark:text-[#9CA3AF]'
-                  }`}
-                >
-                  {pillar.description}
-                </p>
-
-                <ul className="mt-7 space-y-3">
-                  {pillar.highlights.map((item) => (
-                    <li key={item} className="flex items-start gap-3 text-[14.5px]">
-                      <span className="mt-0.5 w-5 h-5 rounded-full bg-[#2D4EFF]/15 text-[#2D4EFF] flex items-center justify-center shrink-0">
-                        <Check size={12} strokeWidth={2.4} />
-                      </span>
-                      <span className={isDarkBand ? 'text-[#D1D5DB]' : 'text-[#374151] dark:text-[#D1D5DB]'}>
-                        {item}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-
-                <div className="mt-9 flex flex-wrap items-center gap-4">
-                  {pillar.liveUrl ? (
-                    <a
-                      href={pillar.liveUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-6 py-3 rounded-full bg-[#2D4EFF] hover:bg-[#1E3CE0] text-white text-[14px] font-semibold transition-colors"
-                    >
-                      {pillar.liveLabel || 'Open Live Product'}
-                      <ArrowUpRight size={16} strokeWidth={2} />
-                    </a>
-                  ) : (
-                    <a
-                      href="#contact"
-                      className={`inline-flex items-center gap-1.5 text-[14.5px] font-semibold hover:text-[#2D4EFF] transition-colors ${
-                        isDarkBand ? 'text-white' : 'text-[#111216] dark:text-white'
-                      }`}
-                    >
-                      Schedule a walkthrough
-                      <ArrowUpRight size={16} strokeWidth={1.8} />
-                    </a>
-                  )}
-
-                  {pillar.secondaryUrl && (
-                    <a
-                      href={pillar.secondaryUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={`inline-flex items-center gap-1.5 text-[14px] font-semibold hover:text-[#2D4EFF] transition-colors ${
-                        isDarkBand ? 'text-[#D1D5DB]' : 'text-[#5C606B] dark:text-[#D1D5DB]'
-                      }`}
-                    >
-                      {pillar.secondaryLabel}
-                      <ArrowUpRight size={15} strokeWidth={1.8} />
-                    </a>
-                  )}
-                </div>
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.25 }}
-                transition={{ duration: 0.55, delay: 0.08 }}
-                className={`lg:col-span-6 ${reverse ? 'lg:order-1' : ''}`}
+                Launch Jinvexa <ArrowUpRight size={15} />
+              </a>
+              <Link to="/jinvexa" className="text-[14px] font-semibold text-[#F4F5F8] hover:text-[#7C93FF] inline-flex items-center gap-1 transition-colors">
+                Product overview <ArrowUpRight size={15} />
+              </Link>
+              <a
+                href={JINVEXA_YT_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[13.5px] text-[#A7AFBE] hover:text-white inline-flex items-center gap-1 transition-colors"
               >
-                <div
-                  className={`rounded-[24px] p-6 sm:p-8 border ${
-                    isDarkBand
-                      ? 'bg-[#14161B] border-white/10 shadow-dark'
-                      : 'bg-white dark:bg-[#14161B] border-[#E6E8EC] dark:border-white/10 shadow-lift dark:shadow-dark'
-                  }`}
-                >
-                  <div
-                    className={`pb-4 mb-5 border-b flex items-center justify-between font-mono text-[12px] ${
-                      isDarkBand
-                        ? 'border-white/10 text-[#9CA3AF]'
-                        : 'border-[#E6E8EC] dark:border-white/10 text-[#5C606B] dark:text-[#9CA3AF]'
-                    }`}
-                  >
-                    <span>{pillar.visual.header}</span>
-                    <span className="inline-flex items-center gap-1.5 text-[#10B981]">
-                      <span className="w-1.5 h-1.5 rounded-full bg-[#10B981]" />
-                      {pillar.visual.badge || 'Healthy'}
-                    </span>
-                  </div>
-
-                  {pillar.visual.formatMix && (
-                    <div className="mb-5">
-                      <div className="flex h-2.5 w-full overflow-hidden rounded-full bg-white/10">
-                        {pillar.visual.formatMix.map((seg) => (
-                          <div
-                            key={seg.label}
-                            className={seg.color}
-                            style={{ width: `${seg.pct}%` }}
-                            title={`${seg.label}: ${seg.pct}%`}
-                          />
-                        ))}
-                      </div>
-                      <div className="mt-2.5 flex flex-wrap gap-x-4 gap-y-1 text-[11.5px] font-mono text-[#9CA3AF]">
-                        {pillar.visual.formatMix.map((seg) => (
-                          <span key={seg.label} className="inline-flex items-center gap-1.5">
-                            <span className={`w-2 h-2 rounded-full ${seg.color}`} />
-                            {seg.label} ({seg.pct}%)
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-
-                  <div className="space-y-3">
-                    {pillar.visual.rows.map((row) => (
-                      <div
-                        key={row.k}
-                        className={`flex items-center justify-between gap-4 px-4 py-3.5 rounded-2xl border ${
-                          isDarkBand
-                            ? 'bg-[#0C0D10]/70 border-white/10'
-                            : 'bg-[#F8F8F6] dark:bg-[#0C0D10]/60 border-[#E6E8EC] dark:border-white/10'
-                        }`}
-                      >
-                        <span className="text-[14px] font-medium">{row.k}</span>
-                        <span className="font-mono text-[12px] text-[#2D4EFF] dark:text-[#7C93FF]">{row.v}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </motion.div>
+                @jinvexa-edu <ArrowUpRight size={14} />
+              </a>
             </div>
-          </section>
-        );
-      })}
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.65 }}
+            className="lg:col-span-7"
+          >
+            <img
+              src="/images/jinvexa-slab.png"
+              alt="Jinvexa layered smoked glass sheets representing structured knowledge"
+              className="w-full h-auto max-h-[460px] object-contain mx-auto select-none"
+            />
+          </motion.div>
+        </div>
+      </section>
+
+      {/* ═══ TWO-UP FULL-BLEED STUDIO SHOWCASE: ERP CORE & AGENTOS ═══ */}
+      <section className="p-3 bg-[#FFFFFF] dark:bg-[#08090C]">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
+          {/* ERP Core — seamless edge-to-edge full-bleed */}
+          <div className="relative h-[560px] sm:h-[600px] overflow-hidden bg-[#d4d8d9] rounded-2xl">
+            <img
+              src="/images/erp-blocks.png"
+              alt="Precision aluminum and glass blocks representing Echelon ERP Core"
+              className="absolute inset-0 w-full h-full object-cover object-[50%_72%] select-none"
+            />
+            <div className="absolute inset-x-0 top-0 h-56 bg-gradient-to-b from-[#d8dbdd]/95 via-[#d8dbdd]/75 to-transparent pointer-events-none" />
+            <div className="relative z-10 p-10 sm:p-12 text-[#17171A] max-w-md">
+              <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#2D4EFF] font-semibold">
+                AI-Native ERP
+              </p>
+              <h2 className="mt-2 font-display font-bold text-[34px] sm:text-[42px] leading-[1.06] tracking-[-0.035em]">
+                ERP Core
+              </h2>
+              <p className="mt-2 text-[16px] text-[#17171A]/80 leading-relaxed">
+                Finance, Procurement, Inventory, and HRMS unified on one calm, audited ledger with zero-downtime connectors.
+              </p>
+              <div className="mt-5 flex items-center gap-5">
+                <Link to="/erp" className="text-[14px] font-semibold text-[#17171A] hover:text-[#2D4EFF] inline-flex items-center gap-1 transition-colors">
+                  Explore ERP <ArrowUpRight size={15} />
+                </Link>
+                <Link to="/pricing" className="text-[14px] font-medium text-[#17171A]/75 hover:text-[#17171A] inline-flex items-center gap-1 transition-colors">
+                  ROI Calculator <ArrowUpRight size={14} />
+                </Link>
+              </div>
+            </div>
+          </div>
+
+          {/* AgentOS — seamless edge-to-edge full-bleed */}
+          <div className="relative h-[560px] sm:h-[600px] overflow-hidden bg-[#080808] rounded-2xl">
+            <img
+              src="/images/agentos-sphere.png"
+              alt="Precision dark titanium sphere representing Echelon AgentOS"
+              className="absolute inset-0 w-full h-full object-cover object-[50%_62%] select-none"
+            />
+            <div className="absolute inset-x-0 top-0 h-56 bg-gradient-to-b from-[#080808]/95 via-[#080808]/75 to-transparent pointer-events-none" />
+            <div className="relative z-10 p-10 sm:p-12 text-[#F4F5F8] max-w-md">
+              <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#7C93FF] font-semibold">
+                Orchestration Runtime
+              </p>
+              <h2 className="mt-2 font-display font-bold text-[34px] sm:text-[42px] leading-[1.06] tracking-[-0.035em]">
+                AgentOS
+              </h2>
+              <p className="mt-2 text-[16px] text-[#A7AFBE] leading-relaxed">
+                Multi-agent execution with typed ERP tools, deterministic policy guardrails, human approvals, and immutable traces.
+              </p>
+              <div className="mt-5 flex items-center gap-5">
+                <Link to="/platform" className="text-[14px] font-semibold text-white hover:text-[#7C93FF] inline-flex items-center gap-1 transition-colors">
+                  Explore AgentOS <ArrowUpRight size={15} />
+                </Link>
+                <Link to="/automations" className="text-[14px] font-medium text-[#A7AFBE] hover:text-white inline-flex items-center gap-1 transition-colors">
+                  Automations <ArrowUpRight size={14} />
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

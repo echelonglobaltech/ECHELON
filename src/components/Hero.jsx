@@ -1,178 +1,82 @@
-import { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowRight, ArrowUpRight, CheckCircle2, Sparkles } from 'lucide-react';
-import { HERO_SCENARIOS, JINVEXA_URL } from '../data/platformData.js';
+import { Link } from 'react-router-dom';
+import { motion } from 'framer-motion';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
+import { JINVEXA_URL } from '@/data/platformData';
 
 export default function Hero() {
-  const [activeId, setActiveId] = useState(HERO_SCENARIOS[0].id);
-  const scenario = HERO_SCENARIOS.find((s) => s.id === activeId) || HERO_SCENARIOS[0];
-
   return (
-    <section id="platform" className="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden arch-grid-bg">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="max-w-4xl mx-auto text-center">
-          <motion.a
+    <section className="relative pt-28 sm:pt-32 pb-0 bg-[#FFFFFF] dark:bg-[#000000] text-[#17171A] dark:text-[#F4F5F8] overflow-hidden">
+      <div className="max-w-5xl mx-auto px-6 text-center">
+        <motion.p
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.45 }}
+          className="font-mono text-[11.5px] uppercase tracking-[0.14em] text-[#66666E] dark:text-[#A7AFBE] mb-4"
+        >
+          Enterprise AI · ERP · Autonomous Agents
+        </motion.p>
+
+        <motion.h1
+          initial={{ opacity: 0, y: 14 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.55, delay: 0.05, ease: [0.22, 1, 0.36, 1] }}
+          className="font-display font-bold text-[2.75rem] sm:text-[4rem] md:text-[4.85rem] leading-[1.03] tracking-[-0.04em]"
+        >
+          Software built to run the enterprise.
+        </motion.h1>
+
+        <motion.p
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.55, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
+          className="mt-5 text-[17px] sm:text-[20px] leading-[1.55] text-[#66666E] dark:text-[#A7AFBE] max-w-2xl mx-auto"
+        >
+          ECHELON designs AI-native ERP applications, autonomous agent systems, workflow automations, and <span className="text-[#17171A] dark:text-white font-medium">Jinvexa Learning Cloud</span> — live in production.
+        </motion.p>
+
+        <motion.div
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.18 }}
+          className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5"
+        >
+          <Link
+            to="/contact"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full bg-[#17171A] dark:bg-[#F4F5F8] text-white dark:text-[#08090C] text-[14.5px] font-semibold hover:bg-[#2D4EFF] dark:hover:bg-[#2D4EFF] dark:hover:text-white transition-colors"
+          >
+            Book a Live Demo
+            <ArrowRight size={15} strokeWidth={1.8} />
+          </Link>
+          <a
             href={JINVEXA_URL}
             target="_blank"
             rel="noopener noreferrer"
-            initial={{ opacity: 0, y: 14 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white dark:bg-[#14161B] border border-[#E6E8EC] dark:border-white/10 text-[12.5px] font-medium text-[#111216] dark:text-[#F5F5F7] hover:border-[#2D4EFF]/50 shadow-sm mb-7 transition-colors"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-7 py-3 rounded-full border border-[#E5E5EA] dark:border-white/20 text-[#17171A] dark:text-[#F4F5F8] text-[14.5px] font-semibold hover:border-[#2D4EFF]/50 hover:text-[#2D4EFF] transition-colors"
           >
-            <span className="w-1.5 h-1.5 rounded-full bg-[#10B981] animate-pulse" />
-            <span>Live in Production:</span>
-            <span className="font-semibold text-[#2D4EFF]">Jinvexa Learning Cloud</span>
-            <ArrowUpRight size={13} className="text-[#2D4EFF]" />
-          </motion.a>
-
-          <motion.h1
-            initial={{ opacity: 0, y: 18 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.55, delay: 0.06, ease: [0.22, 1, 0.36, 1] }}
-            className="font-display font-bold text-[2.6rem] sm:text-[3.6rem] md:text-[4.4rem] leading-[1.06] tracking-[-0.035em] text-[#111216] dark:text-[#F5F5F7]"
-          >
-            The AI Platform Behind Modern ERP &amp; Autonomous Operations.
-          </motion.h1>
-
-          <motion.p
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.55, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
-            className="mt-6 text-[17px] sm:text-[19px] leading-[1.6] text-[#5C606B] dark:text-[#9CA3AF] max-w-2xl mx-auto"
-          >
-            ECHELON builds AI-native ERP applications, autonomous AI agents, workflow automations, and <span className="text-[#111216] dark:text-[#F5F5F7] font-medium">Jinvexa</span>—our flagship AI learning platform live in production.
-          </motion.p>
-
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.55, delay: 0.22, ease: [0.22, 1, 0.36, 1] }}
-            className="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3.5"
-          >
-            <a
-              href={JINVEXA_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#2D4EFF] hover:bg-[#1E3CE0] text-white text-[15px] font-semibold transition-all shadow-soft"
-            >
-              Launch Jinvexa
-              <ArrowUpRight size={16} strokeWidth={2} />
-            </a>
-            <a
-              href="#contact"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#111216] dark:bg-[#F5F5F7] text-white dark:text-[#111216] text-[15px] font-semibold hover:opacity-90 transition-all"
-            >
-              Book a Live Demo
-              <ArrowRight size={16} strokeWidth={1.8} />
-            </a>
-          </motion.div>
-        </div>
-
-        {/* Interactive Hero Stage */}
-        <motion.div
-          initial={{ opacity: 0, y: 28 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.65, delay: 0.28, ease: [0.22, 1, 0.36, 1] }}
-          className="mt-14 md:mt-16 max-w-5xl mx-auto rounded-[26px] border border-[#E6E8EC] dark:border-white/10 bg-white dark:bg-[#14161B] shadow-lift dark:shadow-dark overflow-hidden"
-        >
-          <div className="px-5 py-3.5 hairline-b flex flex-wrap items-center justify-between gap-3 bg-[#F8F8F6]/70 dark:bg-[#0C0D10]/60">
-            <div className="flex items-center gap-2">
-              <span className="w-2.5 h-2.5 rounded-full bg-[#E6E8EC] dark:bg-white/20" />
-              <span className="w-2.5 h-2.5 rounded-full bg-[#E6E8EC] dark:bg-white/20" />
-              <span className="w-2.5 h-2.5 rounded-full bg-[#E6E8EC] dark:bg-white/20" />
-              <span className="ml-2 font-mono text-[11.5px] text-[#5C606B] dark:text-[#9CA3AF]">
-                echelon.workspace / {scenario.runId}
-              </span>
-            </div>
-
-            <div className="flex items-center gap-1.5 flex-wrap">
-              {HERO_SCENARIOS.map((item) => {
-                const active = item.id === activeId;
-                return (
-                  <button
-                    key={item.id}
-                    type="button"
-                    onClick={() => setActiveId(item.id)}
-                    className={`px-3 py-1.5 rounded-full text-[12px] font-medium transition-colors ${
-                      active
-                        ? 'bg-[#2D4EFF] text-white'
-                        : 'text-[#5C606B] dark:text-[#9CA3AF] hover:bg-black/[0.04] dark:hover:bg-white/[0.06]'
-                    }`}
-                  >
-                    {item.label}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-
-          <AnimatePresence mode="wait">
-            <motion.div
-              key={scenario.id}
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -8 }}
-              transition={{ duration: 0.25 }}
-              className="p-6 md:p-8"
-            >
-              <div className="flex flex-col md:flex-row md:items-start justify-between gap-4 pb-6 hairline-b">
-                <div>
-                  <div className="inline-flex items-center gap-1.5 text-[11.5px] font-mono uppercase tracking-[0.06em] text-[#2D4EFF] font-semibold mb-1.5">
-                    <Sparkles size={13} strokeWidth={1.7} />
-                    <span>{scenario.agent}</span>
-                  </div>
-                  <p className="text-[15px] md:text-[16px] text-[#111216] dark:text-[#F5F5F7] font-medium max-w-2xl">
-                    “{scenario.prompt}”
-                  </p>
-                </div>
-                <span className="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-[#10B981]/10 text-[#059669] dark:text-[#10B981] font-mono text-[11.5px] font-medium border border-[#10B981]/20 shrink-0">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#10B981]" />
-                  Verified · {scenario.total}
-                </span>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5 mt-6">
-                {scenario.steps.map((step, idx) => (
-                  <div
-                    key={step.tool}
-                    className="flex items-start justify-between gap-3 p-4 rounded-2xl border border-[#E6E8EC] dark:border-white/10 bg-[#F8F8F6]/70 dark:bg-[#0C0D10]/55"
-                  >
-                    <div className="flex items-start gap-3">
-                      <CheckCircle2 size={17} strokeWidth={1.75} className="text-[#10B981] mt-0.5 shrink-0" />
-                      <div>
-                        <p className="text-[13.5px] font-semibold text-[#111216] dark:text-[#F5F5F7]">
-                          {idx + 1}. {step.title}
-                        </p>
-                        <p className="font-mono text-[11.5px] text-[#5C606B] dark:text-[#9CA3AF] mt-0.5">
-                          {step.tool}
-                        </p>
-                      </div>
-                    </div>
-                    <span className="font-mono text-[11px] text-[#2D4EFF] shrink-0">{step.ms}</span>
-                  </div>
-                ))}
-              </div>
-
-              <div className="mt-5 pt-4 hairline-t flex flex-wrap items-center justify-between gap-2 text-[12.5px] font-mono text-[#5C606B] dark:text-[#9CA3AF]">
-                <span>{scenario.outcome}</span>
-                {scenario.id === 'jinvexa' ? (
-                  <a
-                    href={JINVEXA_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-[#2D4EFF] hover:underline inline-flex items-center gap-1 font-medium"
-                  >
-                    Open jinvexa.echelontech.online <ArrowUpRight size={13} />
-                  </a>
-                ) : (
-                  <span>Human-in-the-loop guardrails active</span>
-                )}
-              </div>
-            </motion.div>
-          </AnimatePresence>
+            Launch Jinvexa
+            <ArrowUpRight size={15} strokeWidth={1.8} />
+          </a>
         </motion.div>
       </div>
+
+      {/* Seamless bespoke studio visual — pure white in light, pure black in dark */}
+      <motion.div
+        initial={{ opacity: 0, y: 22 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.85, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+        className="mt-6 max-w-[1220px] mx-auto px-4"
+      >
+        <img
+          src="/images/hero-monolith.png"
+          alt="ECHELON precision frosted glass and aluminum monolith"
+          className="dark:hidden w-full h-auto max-h-[500px] object-contain mx-auto select-none"
+        />
+        <img
+          src="/images/jinvexa-slab.png"
+          alt="ECHELON layered smoked glass sheets"
+          className="hidden dark:block w-full h-auto max-h-[480px] object-contain mx-auto select-none"
+        />
+      </motion.div>
     </section>
   );
 }
