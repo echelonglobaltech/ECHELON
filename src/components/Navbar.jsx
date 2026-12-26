@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { AnimatePresence, motion } from 'framer-motion';
+import { AnimatePresence, motion, useScroll, useSpring } from 'framer-motion';
 import { Menu, Moon, Sun, X } from 'lucide-react';
 
 const LINKS = [
@@ -16,6 +16,8 @@ export default function Navbar({ dark, onToggleTheme }) {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const { pathname } = useLocation();
+  const { scrollYProgress } = useScroll();
+  const scaleX = useSpring(scrollYProgress, { stiffness: 260, damping: 32, restDelta: 0.001 });
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 10);
@@ -120,6 +122,11 @@ export default function Navbar({ dark, onToggleTheme }) {
           </motion.nav>
         )}
       </AnimatePresence>
+      <motion.div
+        style={{ scaleX }}
+        className="absolute bottom-0 inset-x-0 h-[1.5px] bg-[#2D4EFF]/80 origin-left pointer-events-none"
+        aria-hidden="true"
+      />
     </header>
   );
 }
