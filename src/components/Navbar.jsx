@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
-import { ArrowUpRight, Menu, Moon, Search, Sun, X } from 'lucide-react';
+import { ArrowUpRight, Menu, Moon, Sun, X } from 'lucide-react';
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -19,7 +19,7 @@ const PLATFORM_LINKS = [
   { to: '/architecture', title: 'Security & Architecture', desc: '4-layer stack, VPC & on-prem topology' },
 ];
 
-export default function Navbar({ dark, onToggleTheme, onOpenSearch }) {
+export default function Navbar({ dark, onToggleTheme }) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const location = useLocation();
@@ -126,16 +126,6 @@ export default function Navbar({ dark, onToggleTheme, onOpenSearch }) {
         </div>
 
         <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={onOpenSearch}
-            className="hidden md:inline-flex items-center gap-2 h-9 px-3 rounded-full border border-border bg-white/75 dark:bg-[#12141A]/75 text-xs text-muted-foreground hover:border-[#2D4EFF]/40 transition-colors"
-          >
-            <Search size={13} />
-            <span>Search</span>
-            <kbd className="font-mono text-[10px] px-1.5 py-0.5 rounded bg-muted text-foreground">⌘K</kbd>
-          </button>
-
           <a
             href={JINVEXA_URL}
             target="_blank"
