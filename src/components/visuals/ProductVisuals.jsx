@@ -128,7 +128,7 @@ export function HeroPlatformVisual() {
                 </div>
                 <div className="mt-6 space-y-2 text-[12px] tabular-nums">
                   <div className="flex justify-between py-1.5 border-b border-[#E5E5EA] dark:border-white/[0.06]">
-                    <span className="text-[#66666E] dark:text-[#A7AFBE]">Invoice Match</span>
+                    <span className="text-[#66666E] dark:text-[#A7AFBE]">Invoice Match (sample)</span>
                     <span className="font-mono font-medium">99.6%</span>
                   </div>
                   <div className="flex justify-between pt-0.5">

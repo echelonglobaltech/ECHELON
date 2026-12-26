@@ -356,7 +356,7 @@ export const SOLUTIONS = [
     industry: 'Manufacturing',
     before: 'Manual BOM spreadsheets & delayed supplier RFQs',
     after: 'Automated reorder signals, bid scoring, and plant-level visibility',
-    outcome: '3× faster PO cycle time',
+    outcome: 'Faster, auditable PO cycles',
   },
   {
     industry: 'Retail & Distribution',
