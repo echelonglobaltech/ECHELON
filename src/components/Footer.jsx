@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
-import { JINVEXA_URL, JINVEXA_YT_URL } from '@/data/platformData';
+import { JINVEXA_URL, JINVEXA_YT_URL, MITRA_URL } from '@/data/platformData';
 
 export default function Footer() {
   return (
@@ -13,7 +13,7 @@ export default function Footer() {
               <span>ECHELON</span>
             </Link>
             <p className="mt-3 max-w-sm leading-relaxed">
-              Enterprise AI platform building AI-native ERP applications, autonomous agents, workflow automations, and Jinvexa Learning Cloud.
+              Enterprise AI platform building AI-native ERP applications, autonomous agents including Mitra-Agent, workflow automations, and Jinvexa Learning Cloud.
             </p>
           </div>
 
@@ -34,6 +34,11 @@ export default function Footer() {
               <li>
                 <a href={JINVEXA_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-[#2D4EFF] font-medium hover:underline">
                   jinvexa.echelontech.online <ArrowUpRight size={13} />
+                </a>
+              </li>
+              <li>
+                <a href={MITRA_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-[#2D4EFF] font-medium hover:underline">
+                  Mitra-Agent (staging) <ArrowUpRight size={13} />
                 </a>
               </li>
               <li><Link to="/jinvexa" className="hover:text-[#17171A] dark:hover:text-white">Jinvexa Overview</Link></li>
