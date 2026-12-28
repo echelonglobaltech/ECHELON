@@ -1,7 +1,23 @@
 export const JINVEXA_URL = 'https://jinvexa.echelontech.online/';
 export const JINVEXA_YT_URL = 'https://www.youtube.com/@jinvexa-edu';
+export const MITRA_URL = 'https://mitra-staging.echelontech.online/';
 
 export const HERO_SCENARIOS = [
+  {
+    id: 'mitra',
+    label: 'Mitra-Agent',
+    runId: 'run_8562',
+    agent: 'Mitra-Agent Lead Intelligence',
+    prompt: 'Discover hospitality leads in Goa, score tech gaps, draft email outreach, and reply using active security docs.',
+    steps: [
+      { title: 'Discovered & deduplicated local businesses', tool: 'mitra.maps.discover_enrich', ms: '214 ms' },
+      { title: 'Scored tech gaps against ICP weights', tool: 'mitra.icp.score_business', ms: '92 ms' },
+      { title: 'Drafted outreach from active company docs', tool: 'mitra.agent.draft_email', ms: '286 ms' },
+      { title: 'Confidence-gated reply queued for approval', tool: 'guard.approval_gate', ms: '48 ms' },
+    ],
+    total: '640 ms',
+    outcome: 'Live at mitra-staging.echelontech.online · Audit logged',
+  },
   {
     id: 'jinvexa',
     label: 'Jinvexa Course AI',
@@ -184,6 +200,18 @@ export const BENTO_PRODUCTS = [
     description:
       'Live production AI L&D platform converting internal SOPs and technical documents into structured multi-format courses, audio with Andrew & Ava, and 1080p animated video lessons.',
     tags: ['Live Product', 'Multi-Tenant', '1080p Studio'],
+  },
+  {
+    id: 'mitra-agent',
+    title: 'Mitra-Agent',
+    category: 'AI Agents',
+    span: 'lg:col-span-1',
+    live: true,
+    url: MITRA_URL,
+    ctaLabel: 'Open Mitra-Agent',
+    description:
+      'Autonomous B2B lead intelligence & outreach agent: local discovery, tech-stack scoring, SMTP/IMAP email replies grounded in lifecycle-scoped company docs, human approval gates, and audit logs.',
+    tags: ['Lead Intelligence', 'SMTP / IMAP', 'Approval Gates'],
   },
   {
     id: 'supply-chain',
