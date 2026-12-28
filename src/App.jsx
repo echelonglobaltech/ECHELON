@@ -13,6 +13,7 @@ const AgentsPage = lazy(() => import('@/pages/AgentsPage'));
 const ErpPage = lazy(() => import('@/pages/ErpPage'));
 const AutomationsPage = lazy(() => import('@/pages/AutomationsPage'));
 const JinvexaPage = lazy(() => import('@/pages/JinvexaPage'));
+const MitraPage = lazy(() => import('@/pages/MitraPage'));
 const SolutionsPage = lazy(() => import('@/pages/SolutionsPage'));
 const ArchitecturePage = lazy(() => import('@/pages/ArchitecturePage'));
 const PricingPage = lazy(() => import('@/pages/PricingPage'));
@@ -72,6 +73,7 @@ export default function App() {
                   <Route path="/erp" element={<ErpPage />} />
                   <Route path="/automations" element={<AutomationsPage />} />
                   <Route path="/jinvexa" element={<JinvexaPage />} />
+                  <Route path="/mitra" element={<MitraPage />} />
                   <Route path="/solutions" element={<SolutionsPage />} />
                   <Route path="/architecture" element={<ArchitecturePage />} />
                   <Route path="/pricing" element={<PricingPage />} />
