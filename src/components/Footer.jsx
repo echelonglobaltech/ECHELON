@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
-import { JINVEXA_URL, JINVEXA_YT_URL, MITRA_URL } from '@/data/platformData';
+import { JINVEXA_URL, JINVEXA_YT_URL } from '@/data/platformData';
 
 export default function Footer() {
   return (
@@ -36,11 +36,7 @@ export default function Footer() {
                   jinvexa.echelontech.online <ArrowUpRight size={13} />
                 </a>
               </li>
-              <li>
-                <a href={MITRA_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-[#2D4EFF] font-medium hover:underline">
-                  Mitra-Agent (staging) <ArrowUpRight size={13} />
-                </a>
-              </li>
+              <li><Link to="/mitra" className="hover:text-[#17171A] dark:hover:text-white">Mitra-Agent Overview</Link></li>
               <li><Link to="/jinvexa" className="hover:text-[#17171A] dark:hover:text-white">Jinvexa Overview</Link></li>
               <li>
                 <a href={JINVEXA_YT_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:text-[#17171A] dark:hover:text-white">

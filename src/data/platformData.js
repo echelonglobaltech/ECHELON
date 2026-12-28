@@ -1,6 +1,5 @@
 export const JINVEXA_URL = 'https://jinvexa.echelontech.online/';
 export const JINVEXA_YT_URL = 'https://www.youtube.com/@jinvexa-edu';
-export const MITRA_URL = 'https://mitra-staging.echelontech.online/';
 
 export const HERO_SCENARIOS = [
   {
@@ -16,7 +15,7 @@ export const HERO_SCENARIOS = [
       { title: 'Confidence-gated reply queued for approval', tool: 'guard.approval_gate', ms: '48 ms' },
     ],
     total: '640 ms',
-    outcome: 'Live at mitra-staging.echelontech.online · Audit logged',
+    outcome: 'Governed pipeline ready · Audit logged',
   },
   {
     id: 'jinvexa',
@@ -206,9 +205,8 @@ export const BENTO_PRODUCTS = [
     title: 'Mitra-Agent',
     category: 'AI Agents',
     span: 'lg:col-span-1',
-    live: true,
-    url: MITRA_URL,
-    ctaLabel: 'Open Mitra-Agent',
+    to: '/mitra',
+    ctaLabel: 'Explore Mitra-Agent',
     description:
       'Autonomous B2B lead intelligence & outreach agent: local discovery, tech-stack scoring, SMTP/IMAP email replies grounded in lifecycle-scoped company docs, human approval gates, and audit logs.',
     tags: ['Lead Intelligence', 'SMTP / IMAP', 'Approval Gates'],
