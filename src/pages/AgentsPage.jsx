@@ -15,7 +15,7 @@ import {
 } from 'lucide-react';
 import { Breadcrumb } from '@/components/ui/breadcrumb';
 import { Badge } from '@/components/ui/badge';
-import { JINVEXA_URL, JINVEXA_YT_URL } from '@/data/platformData';
+import { JINVEXA_URL, JINVEXA_YT_URL, MITRA_URL } from '@/data/platformData';
 import { JinvexaProductVisual } from '@/components/visuals/ProductVisuals';
 
 const ENTERPRISE_AGENTS = [
@@ -33,6 +33,21 @@ const ENTERPRISE_AGENTS = [
     ],
     to: '/jinvexa',
     cta: 'Explore Jinvexa',
+  },
+  {
+    name: 'Mitra-Agent',
+    product: 'Mitra · Lead Intelligence',
+    status: 'Live on Staging',
+    live: true,
+    summary:
+      'Autonomous B2B lead intelligence and outreach agent that discovers local businesses, scores tech-stack gaps, sends emails via SMTP, and answers replies grounded in lifecycle-scoped company docs.',
+    capabilities: [
+      'Territory discovery, phone validation & configurable ICP scoring',
+      'SMTP/IMAP email replies grounded strictly in active company docs',
+      'Human-in-the-loop approval queue for low-confidence or legal replies',
+    ],
+    href: MITRA_URL,
+    cta: 'Open Mitra-Agent',
   },
   {
     name: 'Finance & AP Workflows Agent',
@@ -267,13 +282,25 @@ export default function AgentsPage() {
                 </div>
 
                 <div className="mt-7 pt-4 hairline-t">
-                  <Link
-                    to={agent.to}
-                    className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-[#2D4EFF] hover:underline"
-                  >
-                    {agent.cta}
-                    <ArrowRight size={14} />
-                  </Link>
+                  {agent.href ? (
+                    <a
+                      href={agent.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-[#2D4EFF] hover:underline"
+                    >
+                      {agent.cta}
+                      <ArrowUpRight size={14} />
+                    </a>
+                  ) : (
+                    <Link
+                      to={agent.to}
+                      className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-[#2D4EFF] hover:underline"
+                    >
+                      {agent.cta}
+                      <ArrowRight size={14} />
+                    </Link>
+                  )}
                 </div>
               </div>
             ))}
