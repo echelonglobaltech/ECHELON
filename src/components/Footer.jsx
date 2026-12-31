@@ -60,9 +60,14 @@ export default function Footer() {
 
         <div className="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-[12.5px]">
           <span>&copy; 2026 ECHELON Global Tech. All rights reserved.</span>
-          <a href="mailto:echelonglobaltech@gmail.com" className="hover:text-[#17171A] dark:hover:text-white">
-            echelonglobaltech@gmail.com
-          </a>
+          <div className="flex flex-wrap items-center gap-4">
+            <a href="mailto:mitra@echelontech.online" className="hover:text-[#17171A] dark:hover:text-white">
+              mitra@echelontech.online
+            </a>
+            <a href="mailto:echelonglobaltech@gmail.com" className="hover:text-[#17171A] dark:hover:text-white">
+              echelonglobaltech@gmail.com
+            </a>
+          </div>
         </div>
       </div>
     </footer>

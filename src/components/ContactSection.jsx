@@ -87,9 +87,14 @@ export default function ContactSection({ selectedTrack }) {
               <div className="w-10 h-10 rounded-full border border-[#E5E5EA] dark:border-white/15 flex items-center justify-center text-[#2D4EFF]">
                 <Mail size={16} strokeWidth={1.7} />
               </div>
-              <a href="mailto:echelonglobaltech@gmail.com" className="hover:text-[#2D4EFF] transition-colors font-medium">
-                echelonglobaltech@gmail.com
-              </a>
+              <div className="flex flex-col">
+                <a href="mailto:echelonglobaltech@gmail.com" className="hover:text-[#2D4EFF] transition-colors font-medium">
+                  echelonglobaltech@gmail.com
+                </a>
+                <a href="mailto:mitra@echelontech.online" className="hover:text-[#2D4EFF] transition-colors font-medium text-[13px] text-[#5C606B] dark:text-[#9CA3AF]">
+                  mitra@echelontech.online <span className="text-[11px] font-normal">(Mitra-Agent Inquiries)</span>
+                </a>
+              </div>
             </div>
             <div className="flex items-center gap-3 text-[#5C606B] dark:text-[#9CA3AF]">
               <div className="w-10 h-10 rounded-full border border-[#E5E5EA] dark:border-white/15 flex items-center justify-center text-[#10B981]">
